@@ -1,4 +1,5 @@
-name: Site GitHub Pages
+# Vérifie le projet, puis copie le site sur la branche gh-pages, que GitHub Pages publie.
+name: Vérifier et publier
 
 on:
   push:
@@ -6,20 +7,15 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  publier:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,12 +23,16 @@ jobs:
           node-version: 22
       - name: Vérifier le contenu, l'analyseur et l'absence de livre
         run: npm run check
-      - name: Rassembler les fichiers du site
+      - name: Publier sur gh-pages
         run: |
-          mkdir _site
-          cp -r index.html .nojekyll philo psycho methode shared _site/
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin gh-pages
+          git worktree add -B gh-pages ../site origin/gh-pages
+          rm -rf ../site/*
+          cp -r index.html .nojekyll philo psycho methode shared ../site/
+          echo "$GITHUB_SHA" > ../site/version.txt
+          cd ../site
+          git add -A
+          git commit -m "Publication de $GITHUB_SHA"
+          git push origin gh-pages

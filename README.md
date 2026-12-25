@@ -32,4 +32,6 @@ Ils sont dans le dépôt **privé** `philo-psycho-sources`, à cloner à côté 
 
 ## Mise en ligne
 
-Dans GitHub : Settings → Pages → Source → **GitHub Actions**. Chaque envoi sur `main` vérifie puis publie le site.
+Le site est à l'adresse https://nathanaelsautron.github.io/Philosogie/.
+
+Chaque envoi sur `main` lance les vérifications, puis copie le site sur la branche `gh-pages`, que GitHub Pages publie. Ne pas modifier `gh-pages` à la main. Réglage attendu : Settings → Pages → Deploy from a branch → `gh-pages`, `/ (root)`.

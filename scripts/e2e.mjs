@@ -10,7 +10,7 @@ const shots = process.argv.includes("--captures");
 if (shots) mkdirSync("captures", { recursive: true });
 
 const server = createStaticServer().listen(0);
-const base = `http://localhost:${server.address().port}`;
+const base = process.env.SITE || `http://localhost:${server.address().port}`;
 const browser = await pw.chromium.launch();
 const errors = [];
 const ok = (c, m) => { if (!c) errors.push(m); };
