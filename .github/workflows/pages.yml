@@ -31,7 +31,6 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html .nojekyll philo psycho methode shared _site/
-      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
