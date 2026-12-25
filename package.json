@@ -1,0 +1,15 @@
+{
+  "name": "philo-psycho-prep",
+  "private": true,
+  "type": "module",
+  "description": "Site statique pour apprendre la philosophie et la psychologie. Aucune dépendance en production.",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "content": "node scripts/build-content.mjs",
+    "test": "node --test scripts/analyse.test.mjs",
+    "check:source": "node scripts/check-no-source.mjs",
+    "check": "node scripts/build-content.mjs --check && node --test scripts/analyse.test.mjs && node scripts/check-no-source.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

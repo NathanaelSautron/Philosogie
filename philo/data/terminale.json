@@ -1,0 +1,1998 @@
+[
+ {
+  "id": "art",
+  "titre": "L’art",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *ars* et du grec *technè* : d’abord un savoir-faire. Depuis le XVIIIe siècle, « l’art » au singulier désigne la création d’œuvres destinées à être contemplées.",
+  "mots": "Art / artisanat ; beau / agréable ; imiter / reproduire ; œuvre / produit ; talent / génie.",
+  "probleme": "L’œuvre est une chose fabriquée, sans utilité évidente, et pourtant nous la protégeons mieux que des objets utiles. D’où lui vient cette valeur : de sa beauté, de sa vérité ou du regard qu’on lui porte ?",
+  "theses": "- **Platon** : l’art imite des apparences et nous éloigne deux fois du vrai.\n- **Aristote** : imiter est naturel et fait comprendre ; la tragédie donne forme à la pitié et à la crainte.\n- **Kant** : le beau plaît sans concept et sans intérêt, et pourtant je réclame l’accord de tous.\n- **Hegel** : l’art rend sensible une vérité de l’esprit ; il ne copie pas la nature.\n- **Bergson** : l’artiste voit ce que l’habitude et l’utilité nous cachent.",
+  "exemples": [
+   {
+    "t": "Picasso, *Guernica* (1937)",
+    "fait": "le tableau, peint après le bombardement de la ville basque, ne montre ni avion ni soldat, seulement des corps disloqués en noir et blanc.",
+    "montre": "une œuvre peut être plus vraie qu’une photographie, car elle fait voir le sens d’un événement et non son aspect.",
+    "limite": "sans connaître le contexte, un spectateur peut passer à côté. L’œuvre a-t-elle alors besoin d’un discours ?"
+   },
+   {
+    "t": "Duchamp, *Fontaine* (1917)",
+    "fait": "Duchamp envoie sous pseudonyme un urinoir signé à une exposition new-yorkaise, qui ne l’expose pas.",
+    "montre": "ce qui fait l’art peut tenir au geste et à l’institution, plus qu’à la beauté ou au savoir-faire.",
+    "limite": "si tout peut devenir art, le mot garde-t-il un sens ? Le geste vaut surtout parce qu’il était le premier."
+   }
+  ],
+  "sujets": [
+   "Une œuvre d’art est-elle nécessairement belle ?",
+   "L’art nous détourne-t-il de la réalité ?",
+   "Peut-on apprendre à être artiste ?"
+  ],
+  "piege": "Ne récite pas une histoire des beaux-arts. Choisis une ou deux œuvres et décris-les vraiment : ce sont elles qui portent l’argument.",
+  "psycho": "La théorie de la forme (gestalt) montre que voir, c’est déjà organiser : le spectateur participe à l’œuvre.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "platon",
+    "t": "Platon"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hegel",
+    "t": "G. W. F. Hegel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "freud",
+    "t": "Sigmund Freud"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "jung",
+    "t": "Carl Gustav Jung"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bandura",
+    "t": "Albert Bandura"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gorille",
+    "t": "Simons et Chabris : le gorille invisible"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "bobo",
+    "t": "Bandura : la poupée Bobo"
+   }
+  ]
+ },
+ {
+  "id": "bonheur",
+  "titre": "Le bonheur",
+  "sous": "Notion de terminale",
+  "definition": "« Bon heur » : la bonne chance, *augurium* en latin. Le mot contient donc un paradoxe : nous voulons construire ce que l’étymologie attribue au hasard.",
+  "mots": "Bonheur / plaisir / joie ; désir / besoin ; bien-être / vertu ; chance / mérite.",
+  "probleme": "Tous les hommes veulent être heureux, mais aucun ne sait dire précisément ce qu’il veut. Le bonheur est-il un but que l’on poursuit, ou un effet qui se dérobe à qui le vise ?",
+  "theses": "- **Aristote** : le bonheur est le bien suprême, une activité conforme à l’excellence de l’homme et sur une vie entière.\n- **Épicure** : il est dans l’absence de trouble, par le tri des désirs.\n- **Kant** : c’est un idéal de l’imagination ; la morale nous dit d’en être dignes, pas comme l’obtenir.\n- **Schopenhauer** : la vie oscille entre la souffrance du manque et l’ennui.\n- **Mill** : mieux vaut un être exigeant insatisfait qu’un être borné satisfait.",
+  "exemples": [
+   {
+    "t": "Flaubert, *Madame Bovary* (1857)",
+    "fait": "Emma attend de la vie ce que les romans lui ont promis ; chaque réalité la déçoit par comparaison.",
+    "montre": "le malheur peut venir de l’image que l’on se fait du bonheur, pas du manque réel.",
+    "limite": "Emma est aussi enfermée dans une condition sociale étroite. Tout mettre sur son imagination serait injuste."
+   },
+   {
+    "t": "Huxley, *Le Meilleur des mondes* (1932)",
+    "fait": "une société supprime la souffrance par le conditionnement et une drogue, le soma. Un personnage revendique le droit d’être malheureux.",
+    "montre": "un bonheur donné sans liberté ni vérité ne nous satisfait pas quand nous y réfléchissons.",
+    "limite": "le roman force le trait ; refuser toute politique du bien-être au nom de la liberté serait trop facile."
+   }
+  ],
+  "sujets": [
+   "Le bonheur est-il affaire de volonté ?",
+   "Peut-on être heureux sans le savoir ?",
+   "Faut-il préférer la vérité au bonheur ?"
+  ],
+  "piege": "« Chacun sa conception » n’est pas une réponse, c’est l’arrêt de la réflexion. Demande ce que ces conceptions ont en commun.",
+  "psycho": "L’adaptation hédonique : après un événement heureux ou malheureux, la satisfaction tend souvent à revenir vers son niveau habituel. Un appui solide pour Épicure ou Schopenhauer.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epicure",
+    "t": "Épicure"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "mill",
+    "t": "John Stuart Mill"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epictete",
+    "t": "Épictète"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "spinoza",
+    "t": "Baruch Spinoza"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "pascal",
+    "t": "Blaise Pascal"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "skinner",
+    "t": "B. F. Skinner"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bowlby",
+    "t": "John Bowlby"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "rogers",
+    "t": "Carl Rogers"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "seligman",
+    "t": "Martin Seligman"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "harlow",
+    "t": "Harlow : le tissu plutôt que le lait"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "marshmallow",
+    "t": "Mischel : la friandise différée"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "impuissance",
+    "t": "Seligman et Maier : l’impuissance apprise"
+   }
+  ]
+ },
+ {
+  "id": "conscience",
+  "titre": "La conscience",
+  "sous": "Notion de terminale",
+  "definition": "*Cum scientia*, un savoir qui accompagne. La conscience est le fait de se rapporter à soi et au monde ; en morale, le juge intérieur.",
+  "mots": "Conscience spontanée / réfléchie ; psychologique / morale ; conscience / connaissance de soi ; sujet / objet.",
+  "probleme": "Rien ne m’est plus proche que moi-même, et pourtant je me trompe sur moi. Avoir conscience de soi, est-ce se connaître ?",
+  "theses": "- **Descartes** : « je pense » est la première certitude.\n- **Locke** : l’identité personnelle tient à la continuité de la mémoire.\n- **Hume** : quand j’entre en moi, je ne trouve que des perceptions, jamais un moi.\n- **Husserl** : la conscience n’est pas une boîte ; elle vise toujours quelque chose.\n- **Nietzsche** : elle est une surface tardive, née du besoin de communiquer.",
+  "exemples": [
+   {
+    "t": "Proust et la madeleine",
+    "fait": "un goût fait remonter au narrateur tout un pan d’enfance qu’aucun effort volontaire ne retrouvait.",
+    "montre": "une part de moi-même échappe à ma conscience actuelle et ne se livre pas sur commande.",
+    "limite": "c’est encore la conscience qui recueille et interprète ce souvenir. Elle n’est pas souveraine, mais elle reste nécessaire."
+   },
+   {
+    "t": "Le garçon de café de Sartre",
+    "fait": "dans *L’Être et le Néant*, un serveur a des gestes un peu trop précis : il joue à être garçon de café.",
+    "montre": "une conscience ne coïncide jamais avec un rôle ; elle doit le jouer, parce qu’elle n’est pas une chose.",
+    "limite": "le serveur a aussi un patron. La description minimise la contrainte sociale."
+   }
+  ],
+  "sujets": [
+   "Suis-je ce que j’ai conscience d’être ?",
+   "La conscience de soi rend-elle libre ?",
+   "Peut-on ne pas être soi-même ?"
+  ],
+  "piege": "Précise toujours si tu parles de conscience psychologique ou morale. Beaucoup de copies glissent de l’une à l’autre sans le dire.",
+  "psycho": "L’expérience du gorille invisible : une attention occupée ne remarque pas l’évident. Voir l’onglet Expériences du versant psychologie.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hume",
+    "t": "David Hume"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "sartre",
+    "t": "Jean-Paul Sartre"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "augustin",
+    "t": "Augustin"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "montaigne",
+    "t": "Michel de Montaigne"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "spinoza",
+    "t": "Baruch Spinoza"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "pascal",
+    "t": "Blaise Pascal"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hegel",
+    "t": "G. W. F. Hegel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "beauvoir",
+    "t": "Simone de Beauvoir"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "wundt",
+    "t": "Wilhelm Wundt"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "james",
+    "t": "William James"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "freud",
+    "t": "Sigmund Freud"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "vygotski",
+    "t": "Lev Vygotski"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "festinger",
+    "t": "Leon Festinger"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "loftus",
+    "t": "Elizabeth Loftus"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "damasio",
+    "t": "Antonio Damasio"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "asch-conformisme",
+    "t": "Asch : nier ce que l’on voit"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "loftus-souvenir",
+    "t": "Loftus et Palmer : un verbe change le souvenir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gorille",
+    "t": "Simons et Chabris : le gorille invisible"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "dissonance",
+    "t": "Festinger et Carlsmith : un dollar pour mentir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "libet",
+    "t": "Libet : le cerveau décide-t-il avant moi ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gage",
+    "t": "Phineas Gage : une barre dans le crâne"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "split-brain",
+    "t": "Sperry et Gazzaniga : deux moitiés de cerveau"
+   }
+  ]
+ },
+ {
+  "id": "devoir",
+  "titre": "Le devoir",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *debere*, être en dette. Le devoir est ce que je me reconnais obligé de faire, même quand rien ne m’y force.",
+  "mots": "Obligation / contrainte ; devoir / intérêt ; morale / droit ; intention / conséquence.",
+  "probleme": "Le devoir s’impose à moi et pourtant il suppose que je puisse le refuser. Obéir à son devoir, est-ce encore être libre ?",
+  "theses": "- **Kant** : l’action morale est faite par devoir et selon une maxime universalisable.\n- **Mill** : il faut juger l’acte à ses effets sur le bien de tous.\n- **Rousseau** : la pitié précède le raisonnement moral.\n- **Nietzsche** : le devoir a une histoire, faite aussi de dressage et de cruauté.\n- **Weber** : l’éthique de conviction s’oppose à l’éthique de responsabilité, attentive aux suites.",
+  "exemples": [
+   {
+    "t": "Antigone",
+    "fait": "chez Sophocle, elle enterre son frère malgré l’interdiction de Créon, et le paie de sa vie.",
+    "montre": "deux devoirs peuvent se contredire, celui envers la cité et celui envers les morts.",
+    "limite": "Créon n’est pas un pur tyran ; il sort d’une guerre civile et défend l’ordre commun. L’intérêt du drame tient à cette double raison."
+   },
+   {
+    "t": "Le mensonge à l’assassin",
+    "fait": "un meurtrier demande où se cache ton ami. Kant, contre Benjamin Constant, maintient qu’il ne faut pas mentir.",
+    "montre": "un devoir vraiment inconditionnel conduit à des conséquences que notre jugement refuse.",
+    "limite": "l’exemple est extrême. Il interroge la règle, il n’autorise pas le mensonge ordinaire."
+   }
+  ],
+  "sujets": [
+   "Faire son devoir, est-ce renoncer à sa liberté ?",
+   "Peut-on avoir le devoir de désobéir ?",
+   "Suffit-il d’avoir bonne conscience pour bien agir ?"
+  ],
+  "piege": "Ne confonds pas obligation et contrainte : je peux manquer à une obligation, pas échapper à une contrainte physique.",
+  "psycho": "Milgram : obéir à une autorité peut suffire à faire taire ce que l’on croit être son devoir.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "mill",
+    "t": "John Stuart Mill"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "milgram",
+    "t": "Stanley Milgram"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epictete",
+    "t": "Épictète"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "sartre",
+    "t": "Jean-Paul Sartre"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "arendt",
+    "t": "Hannah Arendt"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bandura",
+    "t": "Albert Bandura"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "milgram-obeissance",
+    "t": "Milgram : obéir jusqu’où ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "harlow",
+    "t": "Harlow : le tissu plutôt que le lait"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "bobo",
+    "t": "Bandura : la poupée Bobo"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "temoins",
+    "t": "Darley et Latané : l’effet du témoin"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gage",
+    "t": "Phineas Gage : une barre dans le crâne"
+   }
+  ]
+ },
+ {
+  "id": "etat",
+  "titre": "L’État",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *status*, ce qui tient debout. Institution durable qui exerce sur un territoire un pouvoir souverain et survit à ceux qui gouvernent.",
+  "mots": "État / gouvernement / nation / société ; pouvoir / autorité ; légal / légitime ; force / droit.",
+  "probleme": "L’État nous protège par un pouvoir qui pourrait nous écraser. La liberté a-t-elle besoin de lui ou commence-t-elle où il s’arrête ?",
+  "theses": "- **Hobbes** : sans pouvoir commun, la vie serait une guerre de chacun contre chacun.\n- **Rousseau** : l’autorité n’est légitime que si le peuple est l’auteur de la loi.\n- **Marx** : l’État sert la classe dominante.\n- **Weber** : il revendique avec succès le monopole de la violence physique légitime.\n- **Clastres** : des sociétés s’organisent pour empêcher un pouvoir séparé d’apparaître.",
+  "exemples": [
+   {
+    "t": "La nuit du 4 août 1789",
+    "fait": "l’Assemblée proclame l’abolition des privilèges.",
+    "montre": "l’État peut être un instrument d’émancipation, en remplaçant des dépendances personnelles par une loi commune.",
+    "limite": "une partie des droits seigneuriaux devait d’abord être rachetée. La proclamation n’est pas encore la réalité."
+   },
+   {
+    "t": "Orwell, *1984* (1949)",
+    "fait": "le pouvoir surveille, réécrit les archives et appauvrit la langue.",
+    "montre": "un État total ne veut pas seulement l’obéissance, il veut que l’on ne puisse plus penser autrement.",
+    "limite": "c’est une fiction. L’appliquer à toute administration moderne affaiblit la notion de totalitarisme."
+   }
+  ],
+  "sujets": [
+   "L’État est-il l’ennemi de la liberté ?",
+   "Peut-on vivre en société sans État ?",
+   "L’État doit-il nous rendre heureux ?"
+  ],
+  "piege": "Ne mélange pas l’État et le gouvernement du moment : le second change, le premier demeure.",
+  "psycho": "Asch et Milgram éclairent l’obéissance politique : elle passe aussi par le regard des autres et par l’autorité reconnue.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hobbes",
+    "t": "Thomas Hobbes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "marx",
+    "t": "Karl Marx"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "milgram",
+    "t": "Stanley Milgram"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "machiavel",
+    "t": "Nicolas Machiavel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "tocqueville",
+    "t": "Alexis de Tocqueville"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "arendt",
+    "t": "Hannah Arendt"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "foucault",
+    "t": "Michel Foucault"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rawls",
+    "t": "John Rawls"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "milgram-obeissance",
+    "t": "Milgram : obéir jusqu’où ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "asch-conformisme",
+    "t": "Asch : nier ce que l’on voit"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "impuissance",
+    "t": "Seligman et Maier : l’impuissance apprise"
+   }
+  ]
+ },
+ {
+  "id": "inconscient",
+  "titre": "L’inconscient",
+  "sous": "Notion de terminale",
+  "definition": "Adjectif : ce dont on n’a pas conscience. Nom, chez Freud : une instance psychique active, séparée de la conscience par le refoulement.",
+  "mots": "Inconscient / non conscient / préconscient ; pulsion / instinct ; refouler / oublier ; déterminer / influencer.",
+  "probleme": "Si une part de moi agit à mon insu, suis-je encore responsable de ce que je fais ?",
+  "theses": "- **Leibniz** : nous avons des perceptions trop petites pour être remarquées.\n- **Freud** : le moi n’est pas maître chez lui ; rêves, lapsus et symptômes ont un sens.\n- **Sartre** : pour refouler, il faut bien connaître ce que l’on refoule ; parlons plutôt de mauvaise foi.\n- **Alain** : attention à ne pas inventer un autre moi qui penserait à ma place.\n- **Popper** : la psychanalyse explique tout, donc elle ne risque aucune réfutation.",
+  "exemples": [
+   {
+    "t": "Le lapsus d’ouverture",
+    "fait": "Freud rapporte le cas d’un président d’assemblée qui déclare la séance close au moment de l’ouvrir.",
+    "montre": "une erreur peut être sensée et trahir une intention que l’on ne voulait pas dire.",
+    "limite": "beaucoup d’erreurs de langue s’expliquent par la fatigue ou la proximité des sons. Tout lapsus n’est pas un aveu."
+   },
+   {
+    "t": "Zola, *Thérèse Raquin* (1867)",
+    "fait": "après avoir tué le mari, les amants voient revenir le noyé entre eux et sombrent dans l’angoisse.",
+    "montre": "ce que l’on veut enterrer revient sous une autre forme.",
+    "limite": "Zola parle de tempéraments et de nerfs, pas d’inconscient. L’interprétation est la nôtre, il faut le dire."
+   }
+  ],
+  "sujets": [
+   "L’inconscient est-il une excuse ?",
+   "Peut-on se connaître soi-même sans autrui ?",
+   "L’hypothèse de l’inconscient est-elle scientifique ?"
+  ],
+  "piege": "N’écris pas « subconscient », et ne présente pas l’inconscient comme un fait établi : Freud lui-même le défend comme une hypothèse.",
+  "psycho": "La psychologie cognitive étudie des traitements non conscients très réels, mais ils ne sont pas refoulés. Deux sens à ne pas confondre.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "sartre",
+    "t": "Jean-Paul Sartre"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "popper",
+    "t": "Karl Popper"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "freud",
+    "t": "Sigmund Freud"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "jung",
+    "t": "Carl Gustav Jung"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "pavlov",
+    "t": "Ivan Pavlov"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "petit-albert",
+    "t": "Watson et Rayner : le petit Albert"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "libet",
+    "t": "Libet : le cerveau décide-t-il avant moi ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "split-brain",
+    "t": "Sperry et Gazzaniga : deux moitiés de cerveau"
+   }
+  ]
+ },
+ {
+  "id": "justice",
+  "titre": "La justice",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *jus*, le droit. Le mot désigne une vertu, une institution et un idéal : rendre à chacun ce qui lui revient.",
+  "mots": "Légal / légitime ; égalité / équité ; justice / vengeance ; droit naturel / droit positif.",
+  "probleme": "La justice s’exprime dans des lois, mais nous jugeons certaines lois injustes. D’après quoi ?",
+  "theses": "- **Aristote** : distinguer justice distributive et justice corrective ; l’équité corrige la généralité de la loi.\n- **Pascal** : ne pouvant rendre fort ce qui est juste, on a rendu juste ce qui est fort.\n- **Kelsen** : le droit est un ordre de normes, distinct de la morale.\n- **Rawls** : sont justes les principes choisis sans connaître sa place.\n- **Platon** : la justice est l’harmonie des parties, dans l’âme comme dans la cité.",
+  "exemples": [
+   {
+    "t": "L’affaire Dreyfus",
+    "fait": "condamné en 1894 sur de fausses preuves, Dreyfus n’est réhabilité par la justice qu’en 1906.",
+    "montre": "une institution peut suivre des formes légales et produire une injustice, puis se corriger grâce au débat public.",
+    "limite": "il a fallu douze ans et des engagements exceptionnels. La correction n’est pas garantie."
+   },
+   {
+    "t": "L’histoire du viol",
+    "fait": "l’historien Georges Vigarello montre que, sous l’Ancien Régime, le crime est jugé surtout comme une atteinte à l’honneur ou aux mœurs. Le code pénal de 1791 le range parmi les attentats contre les personnes, et la loi française de 1980 le définit précisément.",
+    "montre": "ce qu’une société reconnaît comme injustice dépend de la place qu’elle accorde aux personnes. La loi progresse quand elle nomme mieux.",
+    "limite": "un texte ne change pas aussitôt les jugements ni les regards. Le droit et les mœurs n’avancent pas au même rythme."
+   }
+  ],
+  "sujets": [
+   "Une loi peut-elle être injuste ?",
+   "La justice consiste-t-elle à traiter tout le monde de la même façon ?",
+   "Peut-on se faire justice soi-même ?"
+  ],
+  "piege": "Annonce toujours de quelle justice tu parles : l’institution, la vertu ou l’idéal.",
+  "psycho": "Les expériences sur le jugement social montrent que nous expliquons volontiers la conduite d’autrui par son caractère, en négligeant sa situation. Un juge doit s’en méfier.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "platon",
+    "t": "Platon"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "pascal",
+    "t": "Blaise Pascal"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rawls",
+    "t": "John Rawls"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "machiavel",
+    "t": "Nicolas Machiavel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hobbes",
+    "t": "Thomas Hobbes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "tocqueville",
+    "t": "Alexis de Tocqueville"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "mill",
+    "t": "John Stuart Mill"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "marx",
+    "t": "Karl Marx"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "beauvoir",
+    "t": "Simone de Beauvoir"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "foucault",
+    "t": "Michel Foucault"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "milgram",
+    "t": "Stanley Milgram"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "loftus",
+    "t": "Elizabeth Loftus"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "milgram-obeissance",
+    "t": "Milgram : obéir jusqu’où ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "loftus-souvenir",
+    "t": "Loftus et Palmer : un verbe change le souvenir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "prison-stanford",
+    "t": "Zimbardo : la prison de Stanford"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "temoins",
+    "t": "Darley et Latané : l’effet du témoin"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "rosenhan",
+    "t": "Rosenhan : être sain chez les fous"
+   }
+  ]
+ },
+ {
+  "id": "langage",
+  "titre": "Le langage",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *lingua*. Faculté humaine de signifier au moyen de signes ; la langue en est une forme sociale, la parole un usage individuel.",
+  "mots": "Langage / langue / parole ; signe / signal ; dire / montrer ; nommer / classer.",
+  "probleme": "Les mots nous permettent de penser et de partager, mais ils sont à tout le monde. Peuvent-ils dire ce qui n’est qu’à moi ?",
+  "theses": "- **Descartes** : seule la parole inventive prouve la pensée.\n- **Saussure** : le lien entre le son et l’idée est arbitraire ; la langue est un système de différences.\n- **Bergson** : les mots étiquettent les choses et effacent la nuance.\n- **Hegel** : une pensée sans mots reste obscure.\n- **Austin** : dire, c’est parfois faire, comme promettre ou baptiser.",
+  "exemples": [
+   {
+    "t": "La novlangue d’Orwell",
+    "fait": "dans *1984*, le pouvoir supprime des mots pour rendre certaines pensées impossibles.",
+    "montre": "la langue n’est pas un simple vêtement de la pensée ; l’appauvrir, c’est l’affaiblir.",
+    "limite": "les personnages sentent encore ce qu’ils ne peuvent plus dire. La pensée déborde peut-être les mots."
+   },
+   {
+    "t": "« Oui » à la mairie",
+    "fait": "prononcé devant l’officier d’état civil, un mot modifie la situation juridique de deux personnes.",
+    "montre": "le langage n’est pas seulement descriptif, il agit.",
+    "limite": "il n’agit que parce qu’une institution le reconnaît. La force n’est pas dans le mot seul."
+   }
+  ],
+  "sujets": [
+   "Peut-on tout dire ?",
+   "Le langage trahit-il la pensée ?",
+   "Parler, est-ce agir ?"
+  ],
+  "piege": "Les abeilles communiquent, mais leurs danses renvoient à un nombre limité de situations. Ne confonds pas communication et langage.",
+  "psycho": "Whorf supposait que la langue détermine la pensée. La recherche actuelle retient une version plus faible : elle l’oriente.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hegel",
+    "t": "G. W. F. Hegel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "vygotski",
+    "t": "Lev Vygotski"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "rogers",
+    "t": "Carl Rogers"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "chomsky",
+    "t": "Noam Chomsky"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "loftus",
+    "t": "Elizabeth Loftus"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "loftus-souvenir",
+    "t": "Loftus et Palmer : un verbe change le souvenir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "split-brain",
+    "t": "Sperry et Gazzaniga : deux moitiés de cerveau"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "rosenhan",
+    "t": "Rosenhan : être sain chez les fous"
+   }
+  ]
+ },
+ {
+  "id": "liberte",
+  "titre": "La liberté",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *liber*, l’homme qui n’est pas esclave. D’abord un statut, puis un pouvoir intérieur de choisir.",
+  "mots": "Libre arbitre / autonomie ; liberté / licence ; déterminisme / fatalisme ; indépendance / liberté politique.",
+  "probleme": "Je me sens libre quand je choisis, mais mes choix ont des causes. Ce sentiment prouve-t-il quelque chose ?",
+  "theses": "- **Descartes** : la volonté est infinie, et nous l’éprouvons en nous.\n- **Spinoza** : se croire libre, c’est ignorer les causes ; être libre, c’est les comprendre.\n- **Rousseau et Kant** : obéir à la loi que l’on se donne, voilà la liberté.\n- **Sartre** : nous sommes condamnés à être libres.\n- **Épictète** : ce qui dépend de nous ne peut nous être ôté.",
+  "exemples": [
+   {
+    "t": "L’esclave et l’empereur",
+    "fait": "Épictète fut esclave, Marc Aurèle empereur, et tous deux défendent la même philosophie.",
+    "montre": "la liberté peut être pensée comme un rapport à soi, indépendamment de la condition extérieure.",
+    "limite": "cette idée peut servir à justifier les chaînes d’autrui. La liberté intérieure ne dispense pas de l’autre."
+   },
+   {
+    "t": "Rosa Parks, 1955",
+    "fait": "à Montgomery, elle refuse de céder sa place dans un bus ségrégué ; un long boycott s’ensuit.",
+    "montre": "la liberté se prouve dans un acte qui refuse la règle, et devient réelle en devenant collective.",
+    "limite": "elle n’agit pas sur un coup de tête, elle militait déjà. L’acte libre a une préparation."
+   }
+  ],
+  "sujets": [
+   "Être libre, est-ce faire ce que l’on veut ?",
+   "La liberté est-elle une illusion ?",
+   "Peut-on être libre sans les autres ?"
+  ],
+  "piege": "La formule « ma liberté s’arrête où commence celle des autres » est un lieu commun. Si tu la cites, discute-la : pourquoi autrui serait-il seulement une limite ?",
+  "psycho": "Libet a mesuré une activité cérébrale avant la décision consciente. Le résultat est discuté : il porte sur un geste sans enjeu, pas sur un choix réfléchi.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epictete",
+    "t": "Épictète"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "spinoza",
+    "t": "Baruch Spinoza"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "sartre",
+    "t": "Jean-Paul Sartre"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epicure",
+    "t": "Épicure"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hobbes",
+    "t": "Thomas Hobbes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "tocqueville",
+    "t": "Alexis de Tocqueville"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "mill",
+    "t": "John Stuart Mill"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "beauvoir",
+    "t": "Simone de Beauvoir"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "foucault",
+    "t": "Michel Foucault"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rawls",
+    "t": "John Rawls"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "freud",
+    "t": "Sigmund Freud"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "pavlov",
+    "t": "Ivan Pavlov"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "skinner",
+    "t": "B. F. Skinner"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bandura",
+    "t": "Albert Bandura"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bowlby",
+    "t": "John Bowlby"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "rogers",
+    "t": "Carl Rogers"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "milgram",
+    "t": "Stanley Milgram"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "kahneman",
+    "t": "Daniel Kahneman"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "seligman",
+    "t": "Martin Seligman"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "milgram-obeissance",
+    "t": "Milgram : obéir jusqu’où ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "asch-conformisme",
+    "t": "Asch : nier ce que l’on voit"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "petit-albert",
+    "t": "Watson et Rayner : le petit Albert"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "bobo",
+    "t": "Bandura : la poupée Bobo"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "marshmallow",
+    "t": "Mischel : la friandise différée"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "prison-stanford",
+    "t": "Zimbardo : la prison de Stanford"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "temoins",
+    "t": "Darley et Latané : l’effet du témoin"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "libet",
+    "t": "Libet : le cerveau décide-t-il avant moi ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gage",
+    "t": "Phineas Gage : une barre dans le crâne"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "impuissance",
+    "t": "Seligman et Maier : l’impuissance apprise"
+   }
+  ]
+ },
+ {
+  "id": "nature",
+  "titre": "La nature",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *natura*, de *nasci*, naître. Le mot a deux sens : l’ensemble de ce qui existe sans l’homme, et l’essence d’une chose.",
+  "mots": "Nature / culture ; inné / acquis ; naturel / normal ; milieu / environnement.",
+  "probleme": "Nous opposons la nature à l’homme et nous disons qu’il en fait partie. Est-elle ce que nous devons dominer, imiter ou respecter ?",
+  "theses": "- **Aristote** : la nature agit en vue de fins et porte en elle le principe de son mouvement.\n- **Descartes** : connaître ses lois peut nous rendre comme ses maîtres et possesseurs.\n- **Rousseau** : elle sert à mesurer ce que la société a fait de nous.\n- **Merleau-Ponty** : en l’homme, tout est naturel et tout est fabriqué.\n- **Jonas** : notre puissance nous rend responsables des générations futures.",
+  "exemples": [
+   {
+    "t": "Victor de l’Aveyron",
+    "fait": "vers 1800, un enfant ayant vécu seul en forêt est recueilli ; le médecin Itard tente de l’éduquer, avec un succès limité. Truffaut en fait *L’Enfant sauvage*.",
+    "montre": "sans les autres, l’homme ne retrouve pas une nature pure, il manque de ce qui le rend humain.",
+    "limite": "on ignore s’il souffrait déjà d’un trouble avant l’abandon. Le cas suggère, il ne prouve pas."
+   },
+   {
+    "t": "Le parc « sauvage »",
+    "fait": "les parcs nationaux protègent des paysages que des habitants avaient souvent façonnés, et dont certains furent expulsés, comme à Yellowstone.",
+    "montre": "la nature intacte est parfois une idée culturelle.",
+    "limite": "cela ne supprime pas la réalité des espèces et des équilibres. Que l’idée soit construite ne rend pas la forêt imaginaire."
+   }
+  ],
+  "sujets": [
+   "L’homme est-il un être contre nature ?",
+   "Faut-il respecter la nature ?",
+   "Peut-on opposer nature et culture ?"
+  ],
+  "piege": "« C’est naturel » n’est pas un argument moral. De ce qui est, on ne tire pas directement ce qui doit être.",
+  "psycho": "Le débat inné-acquis est aujourd’hui pensé en interaction : les gènes s’expriment dans un milieu. Études de jumeaux et attachement chez Harlow en donnent des exemples.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "rousseau",
+    "t": "Jean-Jacques Rousseau"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "montaigne",
+    "t": "Michel de Montaigne"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "spinoza",
+    "t": "Baruch Spinoza"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "beauvoir",
+    "t": "Simone de Beauvoir"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "pavlov",
+    "t": "Ivan Pavlov"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "piaget",
+    "t": "Jean Piaget"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "bowlby",
+    "t": "John Bowlby"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "chomsky",
+    "t": "Noam Chomsky"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "damasio",
+    "t": "Antonio Damasio"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "petit-albert",
+    "t": "Watson et Rayner : le petit Albert"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "harlow",
+    "t": "Harlow : le tissu plutôt que le lait"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "bobo",
+    "t": "Bandura : la poupée Bobo"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gage",
+    "t": "Phineas Gage : une barre dans le crâne"
+   }
+  ]
+ },
+ {
+  "id": "raison",
+  "titre": "La raison",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *ratio*, calcul. Faculté de juger, de démontrer et de rendre raison ; au pluriel ou au singulier, aussi le motif d’un acte.",
+  "mots": "Rationnel / raisonnable ; raison / passion ; cause / raison ; démontrer / persuader.",
+  "probleme": "La raison prétend juger de tout. Peut-elle juger d’elle-même et reconnaître ses limites ?",
+  "theses": "- **Descartes** : elle est également répartie, seule la méthode manque.\n- **Pascal** : il y a deux excès, exclure la raison et n’admettre qu’elle.\n- **Hume** : elle sert les passions, qui seules font agir.\n- **Kant** : elle doit faire la critique d’elle-même.\n- **Horkheimer et Adorno** : réduite au calcul des moyens, elle peut servir la barbarie.",
+  "exemples": [
+   {
+    "t": "Goya, *Le sommeil de la raison produit des monstres*",
+    "fait": "dans cette gravure de la fin du XVIIIe siècle, un homme s’endort à sa table et des oiseaux de nuit l’entourent.",
+    "montre": "quand la raison se retire, la superstition et la violence reviennent.",
+    "limite": "le mot espagnol *sueño* veut dire aussi « rêve ». C’est peut-être la raison qui, en rêvant trop, produit ses monstres."
+   },
+   {
+    "t": "La conférence de Wannsee, 1942",
+    "fait": "de hauts fonctionnaires organisent en une réunion la coordination de l’extermination des Juifs d’Europe.",
+    "montre": "une organisation parfaitement rationnelle dans ses moyens peut être folle dans ses fins.",
+    "limite": "l’exemple est grave et ne doit pas servir de décor. Emploie-le seulement pour distinguer rationnel et raisonnable."
+   }
+  ],
+  "sujets": [
+   "La raison peut-elle tout expliquer ?",
+   "Est-il toujours raisonnable d’être rationnel ?",
+   "Les passions empêchent-elles de raisonner ?"
+  ],
+  "piege": "Rationnel qualifie l’adaptation des moyens, raisonnable la valeur des fins. Cette seule distinction peut structurer un devoir.",
+  "psycho": "Kahneman et Tversky ont montré des erreurs de jugement régulières, donc prévisibles : nous ne raisonnons pas mal au hasard.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "pascal",
+    "t": "Blaise Pascal"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hume",
+    "t": "David Hume"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "kahneman",
+    "t": "Daniel Kahneman"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "platon",
+    "t": "Platon"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "montaigne",
+    "t": "Michel de Montaigne"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "piaget",
+    "t": "Jean Piaget"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "vygotski",
+    "t": "Lev Vygotski"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "festinger",
+    "t": "Leon Festinger"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "chomsky",
+    "t": "Noam Chomsky"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "damasio",
+    "t": "Antonio Damasio"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "marshmallow",
+    "t": "Mischel : la friandise différée"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "dissonance",
+    "t": "Festinger et Carlsmith : un dollar pour mentir"
+   }
+  ]
+ },
+ {
+  "id": "religion",
+  "titre": "La religion",
+  "sous": "Notion de terminale",
+  "definition": "Deux étymologies discutées : *relegere*, relire avec scrupule, et *religare*, relier. Croyances et pratiques relatives au sacré, qui unissent une communauté.",
+  "mots": "Foi / croyance / savoir ; sacré / profane ; religion / superstition ; théisme / déisme / athéisme.",
+  "probleme": "La religion affirme des vérités qu’elle ne démontre pas. Faut-il la juger sur ce qu’elle dit ou sur ce qu’elle fait vivre ?",
+  "theses": "- **Pascal** : le cœur sent Dieu ; la foi n’est pas une conclusion.\n- **Feuerbach** : l’homme adore en Dieu ses propres qualités.\n- **Marx** : elle est à la fois expression de la misère et protestation contre elle.\n- **Durkheim** : à travers le sacré, la société se célèbre elle-même.\n- **Freud** : elle répond au désir infantile d’être protégé.",
+  "exemples": [
+   {
+    "t": "L’invention du sabbat",
+    "fait": "l’historien Robert Muchembled montre comment, à la fin du Moyen Âge, l’image d’une secte de sorcières liées au diable se construit, puis nourrit les bûchers.",
+    "montre": "une croyance partagée par des gens instruits peut fabriquer les coupables qu’elle redoute.",
+    "limite": "ces procès furent menés aussi par des juges laïques. Le problème tient à la peur et au pouvoir, pas à la seule religion."
+   },
+   {
+    "t": "L’édit de Nantes, 1598",
+    "fait": "Henri IV accorde aux protestants une liberté de culte encadrée, révoquée en 1685 par Louis XIV.",
+    "montre": "la paix civile peut demander de séparer salut des âmes et obéissance politique.",
+    "limite": "c’est une concession du roi, pas encore un droit de l’homme. Ce qui est accordé peut être repris."
+   }
+  ],
+  "sujets": [
+   "La religion est-elle contraire à la raison ?",
+   "Peut-on vivre sans croire ?",
+   "La science rend-elle la religion inutile ?"
+  ],
+  "piege": "Ni catéchisme ni procès. Et ne parle pas de « la » religion à partir d’une seule.",
+  "psycho": "Festinger a étudié un groupe dont la prophétie avait échoué : la croyance de certains membres en sortit renforcée. C’est la dissonance cognitive.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "pascal",
+    "t": "Blaise Pascal"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "marx",
+    "t": "Karl Marx"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "freud",
+    "t": "Sigmund Freud"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "festinger",
+    "t": "Leon Festinger"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "augustin",
+    "t": "Augustin"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "james",
+    "t": "William James"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "jung",
+    "t": "Carl Gustav Jung"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "dissonance",
+    "t": "Festinger et Carlsmith : un dollar pour mentir"
+   }
+  ]
+ },
+ {
+  "id": "science",
+  "titre": "La science",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *scire*, savoir. Connaissance méthodique, qui se soumet à la preuve et à la discussion.",
+  "mots": "Science / opinion ; loi / fait ; théorie / hypothèse ; expliquer / comprendre.",
+  "probleme": "La science est notre savoir le plus sûr, et pourtant elle se corrige sans cesse. Comment se fier à ce qui change ?",
+  "theses": "- **Bachelard** : on connaît contre une connaissance antérieure ; l’opinion pense mal.\n- **Popper** : est scientifique ce qui s’expose à être réfuté.\n- **Kuhn** : la science connaît des révolutions, pas seulement des additions.\n- **Dilthey** : nous expliquons la nature, nous comprenons la vie de l’esprit.\n- **Hume** : aucune série d’observations ne garantit la suivante.",
+  "exemples": [
+   {
+    "t": "Semmelweis",
+    "fait": "à Vienne en 1847, il impose le lavage des mains aux médecins et la mortalité des accouchées chute. Ses confrères le suivent peu.",
+    "montre": "un fait ne parle pas seul. Sans théorie des microbes, le résultat restait difficile à accepter.",
+    "limite": "son caractère et sa publication tardive ont joué. L’histoire du génie incompris est trop simple."
+   },
+   {
+    "t": "L’éclipse de 1919",
+    "fait": "des mesures de la déviation de la lumière près du Soleil sont jugées conformes aux prédictions d’Einstein.",
+    "montre": "une bonne théorie risque une prédiction précise qui aurait pu être fausse.",
+    "limite": "les mesures étaient délicates et furent discutées. Une expérience isolée ne suffit pas à trancher."
+   }
+  ],
+  "sujets": [
+   "La science n’est-elle qu’une croyance parmi d’autres ?",
+   "Y a-t-il des limites à la connaissance scientifique ?",
+   "La science nous apprend-elle à vivre ?"
+  ],
+  "piege": "« Ce n’est qu’une théorie » est un contresens : en science, une théorie est un ensemble d’explications éprouvées.",
+  "psycho": "La psychologie connaît une crise de réplication depuis les années 2010. Exemple idéal d’une science qui se corrige.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hume",
+    "t": "David Hume"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "popper",
+    "t": "Karl Popper"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "foucault",
+    "t": "Michel Foucault"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "wundt",
+    "t": "Wilhelm Wundt"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "piaget",
+    "t": "Jean Piaget"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "kahneman",
+    "t": "Daniel Kahneman"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gorille",
+    "t": "Simons et Chabris : le gorille invisible"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "petit-albert",
+    "t": "Watson et Rayner : le petit Albert"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "prison-stanford",
+    "t": "Zimbardo : la prison de Stanford"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "libet",
+    "t": "Libet : le cerveau décide-t-il avant moi ?"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "rosenhan",
+    "t": "Rosenhan : être sain chez les fous"
+   }
+  ]
+ },
+ {
+  "id": "technique",
+  "titre": "La technique",
+  "sous": "Notion de terminale",
+  "definition": "Du grec *technè*, art et savoir-faire. Ensemble des procédés efficaces par lesquels l’homme transforme son milieu.",
+  "mots": "Technique / technologie ; outil / machine ; moyen / fin ; progrès technique / progrès moral.",
+  "probleme": "Nous fabriquons des moyens, puis nous nous adaptons à eux. La technique est-elle un instrument neutre ?",
+  "theses": "- **Aristote** : la main est l’outil des outils, parce que l’homme est intelligent.\n- **Descartes** : elle soulage le travail et soigne les corps.\n- **Marx** : le moulin à bras et le moulin à vapeur ne vont pas avec la même société.\n- **Heidegger** : la technique moderne nous fait voir la nature comme un stock disponible.\n- **Simondon** : notre malaise vient de ce que nous ignorons nos objets techniques.",
+  "exemples": [
+   {
+    "t": "Prométhée",
+    "fait": "dans le *Protagoras* de Platon, l’homme naît nu. Prométhée vole pour lui le feu et l’habileté technique, puis Zeus doit envoyer la pudeur et la justice.",
+    "montre": "la technique supplée la faiblesse naturelle, mais ne suffit pas à vivre ensemble.",
+    "limite": "c’est un mythe exposé par un sophiste. Il sert aussi à justifier son métier de professeur de politique."
+   },
+   {
+    "t": "Chaplin, *Les Temps modernes* (1936)",
+    "fait": "l’ouvrier continue de serrer des boulons imaginaires une fois la chaîne arrêtée.",
+    "montre": "le geste commandé par la machine s’installe dans le corps. L’homme devient l’appendice de son outil.",
+    "limite": "la responsabilité est-elle à la machine ou à l’organisation du travail ? Marx choisirait la seconde."
+   }
+  ],
+  "sujets": [
+   "La technique nous libère-t-elle ?",
+   "Faut-il avoir peur des machines ?",
+   "Peut-on arrêter le progrès technique ?"
+  ],
+  "piege": "Évite l’alternative pour ou contre. La question féconde est : qu’est-ce que tel objet nous fait faire, et qui en décide ?",
+  "psycho": "Le téléphone et l’attention : penser à la charge attentionnelle, étudiée par la psychologie cognitive, plutôt qu’à une dépendance décrétée sans preuve.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "platon",
+    "t": "Platon"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "marx",
+    "t": "Karl Marx"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "arendt",
+    "t": "Hannah Arendt"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "skinner",
+    "t": "B. F. Skinner"
+   }
+  ]
+ },
+ {
+  "id": "temps",
+  "titre": "Le temps",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *tempus*, souvent rapproché d’une racine signifiant couper. Milieu où les choses se succèdent, mesuré par les horloges et vécu par une conscience.",
+  "mots": "Temps / durée / instant ; éternité / immortalité ; mémoire / histoire ; irréversible / irrévocable.",
+  "probleme": "Le passé n’est plus, l’avenir n’est pas encore, le présent s’enfuit. Comment ce qui semble ne pas être peut-il nous dominer ?",
+  "theses": "- **Aristote** : le temps est le nombre du mouvement selon l’avant et l’après.\n- **Augustin** : il est une distension de l’âme.\n- **Kant** : il est une forme de notre sensibilité.\n- **Bergson** : le temps des horloges est de l’espace ; la durée vécue est qualité.\n- **Heidegger** : l’existence se comprend depuis sa fin.",
+  "exemples": [
+   {
+    "t": "Le morceau de sucre",
+    "fait": "Bergson note que, pour boire de l’eau sucrée, il doit attendre que le sucre fonde.",
+    "montre": "le temps vécu ne se comprime pas. Mon impatience n’est pas mesurable comme une longueur.",
+    "limite": "la fonte a pourtant une durée physique, que la chimie calcule. Les deux temps ne s’excluent pas."
+   },
+   {
+    "t": "Ronsard, « Mignonne, allons voir si la rose »",
+    "fait": "la rose fanée le soir même sert d’argument pour cueillir sa jeunesse.",
+    "montre": "la conscience de la fuite du temps donne du prix au présent.",
+    "limite": "l’argument sert aussi à séduire. L’urgence peut devenir une pression, pas une sagesse."
+   }
+  ],
+  "sujets": [
+   "Sommes-nous prisonniers du temps ?",
+   "Le temps est-il notre ennemi ?",
+   "Peut-on vivre au présent ?"
+  ],
+  "piege": "Ne te contente pas de *carpe diem*. Un présent sans projet ni mémoire serait celui de l’animal que décrit Nietzsche, attaché au piquet de l’instant.",
+  "psycho": "Le patient H. M., privé de la capacité de former de nouveaux souvenirs, montre ce qu’est une vie sans passé récent.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "augustin",
+    "t": "Augustin"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "bergson",
+    "t": "Henri Bergson"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "epicure",
+    "t": "Épicure"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "james",
+    "t": "William James"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "loftus-souvenir",
+    "t": "Loftus et Palmer : un verbe change le souvenir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "marshmallow",
+    "t": "Mischel : la friandise différée"
+   }
+  ]
+ },
+ {
+  "id": "travail",
+  "titre": "Le travail",
+  "sous": "Notion de terminale",
+  "definition": "On le rattache souvent au latin *tripalium*, un instrument de contention ; l’origine est discutée. Activité par laquelle l’homme transforme son milieu pour vivre, et se transforme.",
+  "mots": "Travail / emploi / loisir ; œuvre / produit ; aliénation / exploitation ; effort / peine.",
+  "probleme": "Le travail est vécu comme une contrainte, et son absence comme un malheur. Pourquoi tenons-nous à ce qui nous pèse ?",
+  "theses": "- **Aristote** : l’activité libre vaut mieux que le travail nécessaire.\n- **Locke** : en travaillant la terre, j’y mêle quelque chose de moi, d’où la propriété.\n- **Hegel** : le travail est un désir réfréné qui forme l’homme.\n- **Marx** : il est l’essence de l’homme, mais aliéné dans le capitalisme.\n- **Arendt** : distinguer travail cyclique, œuvre durable et action politique.",
+  "exemples": [
+   {
+    "t": "Zola, *Germinal* (1885)",
+    "fait": "les mineurs descendent dès l’enfance pour un salaire qui permet tout juste de redescendre le lendemain.",
+    "montre": "un travail peut détruire celui qui le fait, quand il ne produit plus que la survie.",
+    "limite": "c’est là aussi que naissent la solidarité et la grève. Le travail aliéné rassemble ceux qu’il use."
+   },
+   {
+    "t": "*Robinson Crusoé* (1719)",
+    "fait": "seul sur son île, Robinson mesure le temps, cultive, tient des comptes.",
+    "montre": "le travail ne sert pas qu’à survivre ; il ordonne le monde et retient l’homme de se défaire.",
+    "limite": "Robinson a sauvé du naufrage des outils et toute une éducation. Il n’est jamais vraiment seul."
+   }
+  ],
+  "sujets": [
+   "Travailler, est-ce seulement être utile ?",
+   "Le travail rend-il libre ?",
+   "Une société sans travail est-elle souhaitable ?"
+  ],
+  "piege": "La formule « le travail rend libre » a été placée à l’entrée de camps nazis. Si tu traites ce sujet, tu ne peux pas l’ignorer, ni en faire un effet de style.",
+  "psycho": "Festinger et Carlsmith : mal payés pour dire qu’une tâche ennuyeuse était intéressante, les sujets finissent par la trouver meilleure que ceux qu’on a bien payés.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "aristote",
+    "t": "Aristote"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hegel",
+    "t": "G. W. F. Hegel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "marx",
+    "t": "Karl Marx"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "arendt",
+    "t": "Hannah Arendt"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "festinger",
+    "t": "Leon Festinger"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "skinner",
+    "t": "B. F. Skinner"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "seligman",
+    "t": "Martin Seligman"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "dissonance",
+    "t": "Festinger et Carlsmith : un dollar pour mentir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "impuissance",
+    "t": "Seligman et Maier : l’impuissance apprise"
+   }
+  ]
+ },
+ {
+  "id": "verite",
+  "titre": "La vérité",
+  "sous": "Notion de terminale",
+  "definition": "Du latin *veritas* ; le grec *alètheia* évoque ce qui n’est plus caché. Qualité d’un énoncé, pas d’une chose.",
+  "mots": "Vérité / réalité ; erreur / illusion / mensonge ; certitude / évidence ; relatif / subjectif.",
+  "probleme": "Si chacun a sa vérité, discuter est inutile ; si elle est unique, qui la détient ?",
+  "theses": "- **Protagoras** : l’homme est la mesure de toutes choses.\n- **Descartes** : est vrai ce que je conçois clairement et distinctement.\n- **Thomas d’Aquin** : la vérité est accord de l’intelligence et de la chose.\n- **William James** : une idée vraie est une idée qui se vérifie et réussit dans l’expérience.\n- **Nietzsche** : les vérités sont des illusions dont on a oublié qu’elles en sont.",
+  "exemples": [
+   {
+    "t": "Galilée devant l’Inquisition, 1633",
+    "fait": "il abjure le mouvement de la Terre. Le « et pourtant elle tourne » est une légende tardive.",
+    "montre": "la vérité d’un énoncé ne dépend pas du pouvoir qui l’interdit.",
+    "limite": "ses preuves d’alors étaient incomplètes. La vérité avait aussi besoin de temps pour être démontrée."
+   },
+   {
+    "t": "Kurosawa, *Rashōmon* (1950)",
+    "fait": "plusieurs témoins racontent un même crime, et leurs récits ne s’accordent pas.",
+    "montre": "nous n’accédons aux faits qu’à travers des points de vue intéressés.",
+    "limite": "que les récits divergent n’implique pas qu’il ne s’est rien passé. Il y a bien un mort."
+   }
+  ],
+  "sujets": [
+   "À chacun sa vérité ?",
+   "Peut-on préférer l’illusion à la vérité ?",
+   "Toute vérité est-elle démontrable ?"
+  ],
+  "piege": "« À chacun sa vérité » se contredit : la phrase se veut vraie pour tous. Montre-le, puis cherche ce que la formule voulait protéger.",
+  "psycho": "Loftus : le verbe employé dans une question modifie le souvenir. La sincérité d’un témoin ne garantit pas la vérité.",
+  "liens": [
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "descartes",
+    "t": "René Descartes"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "nietzsche",
+    "t": "Friedrich Nietzsche"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "james",
+    "t": "William James"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "loftus",
+    "t": "Elizabeth Loftus"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "platon",
+    "t": "Platon"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "montaigne",
+    "t": "Michel de Montaigne"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "machiavel",
+    "t": "Nicolas Machiavel"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "hume",
+    "t": "David Hume"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "kant",
+    "t": "Emmanuel Kant"
+   },
+   {
+    "s": "philo",
+    "v": "auteurs",
+    "id": "popper",
+    "t": "Karl Popper"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "piaget",
+    "t": "Jean Piaget"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "festinger",
+    "t": "Leon Festinger"
+   },
+   {
+    "s": "psycho",
+    "v": "auteurs",
+    "id": "kahneman",
+    "t": "Daniel Kahneman"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "asch-conformisme",
+    "t": "Asch : nier ce que l’on voit"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "loftus-souvenir",
+    "t": "Loftus et Palmer : un verbe change le souvenir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "gorille",
+    "t": "Simons et Chabris : le gorille invisible"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "prison-stanford",
+    "t": "Zimbardo : la prison de Stanford"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "dissonance",
+    "t": "Festinger et Carlsmith : un dollar pour mentir"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "split-brain",
+    "t": "Sperry et Gazzaniga : deux moitiés de cerveau"
+   },
+   {
+    "s": "psycho",
+    "v": "experiences",
+    "id": "rosenhan",
+    "t": "Rosenhan : être sain chez les fous"
+   }
+  ]
+ }
+]

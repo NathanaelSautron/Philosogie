@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+captures/
+_site/
+# Les livres restent dans le dépôt privé philo-psycho-sources, jamais ici.
+sources/
+*.pdf
+*.epub
+*.mobi
+*.azw*
+*.djvu

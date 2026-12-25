@@ -1,0 +1,10 @@
+[
+ {"sujet":"Pourquoi obéit-on aux lois ?","forme":"Question ouverte","bon":"progressif","pourquoi":"« Pourquoi » demande des raisons de plus en plus profondes : la crainte, l'intérêt, puis l'adhésion à une loi reconnue comme sienne. Un oui/non n'aurait aucun sens."},
+ {"sujet":"La justice, une illusion ?","forme":"Affirmation étonnée, virgule et point d'interrogation","bon":"dialectique","pourquoi":"On explique d'abord ce qui peut faire croire à une illusion, puis ce qui y résiste, avant de déplacer la question : un idéal n'est pas une illusion parce qu'il n'est pas réalisé."},
+ {"sujet":"Langage et pouvoir","forme":"Deux notions reliées par « et »","bon":"relationnel","pourquoi":"Le sujet est le « et ». Séparer les deux termes en deux parties ferait disparaître la question."},
+ {"sujet":"L'attente","forme":"Notion seule","bon":"paradoxes","pourquoi":"Rien n'est demandé, il faut faire naître les tensions : attendre, est-ce subir le temps ou lui donner un sens ?"},
+ {"sujet":"L'art est-il un luxe ?","forme":"Question fermée","bon":"dialectique","pourquoi":"On peut répondre oui ou non, donc opposer deux thèses. La troisième partie interroge le mot « luxe » : le superflu est peut-être ce qui rend une vie humaine."},
+ {"sujet":"« Le moi est haïssable. »","forme":"Citation","bon":"citation","pourquoi":"Les guillemets signalent une voix. On comprend la thèse, on lui résiste, puis on cherche à quelles conditions elle reste juste."},
+ {"sujet":"À quoi servent les mythes ?","forme":"Question ouverte","bon":"progressif","pourquoi":"On passe d'une utilité visible (expliquer) à une plus profonde (unir), puis à ce qui les éclaire (poser des questions sans réponse démontrable)."},
+ {"sujet":"Progrès et catastrophe","forme":"Deux notions reliées par « et »","bon":"relationnel","pourquoi":"Tout dépend du rapport : la catastrophe arrête-t-elle le progrès, en est-elle l'envers, ou ce qui l'oblige à changer ?"}
+]
