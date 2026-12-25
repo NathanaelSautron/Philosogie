@@ -1,0 +1,50 @@
+[
+ {
+  "a": "La liberté est-elle un fardeau ?",
+  "b": "La liberté, un fardeau.",
+  "q": "Qu’est-ce qui change dans ta tâche ?",
+  "r": "A pose une question : tu dois répondre. B affirme : tu dois d’abord comprendre de quelle expérience vient cette phrase, puis en chercher les limites."
+ },
+ {
+  "a": "Peut-on tout dire ?",
+  "b": "Tout peut-il être dit ?",
+  "q": "Où est l’accent ?",
+  "r": "A met en avant celui qui parle, donc le droit et la morale. B met en avant les choses à dire, donc les limites du langage."
+ },
+ {
+  "a": "Le travail est-il une contrainte ?",
+  "b": "Le travail n’est-il qu’une contrainte ?",
+  "q": "Que concède la seconde phrase ?",
+  "r": "B accorde déjà que le travail est une contrainte et demande ce qu’il est de plus. Consacrer une partie à prouver la contrainte serait perdre un tiers du devoir."
+ },
+ {
+  "a": "Le progrès est-il souhaitable ?",
+  "b": "Tout progrès est-il souhaitable ?",
+  "q": "Que fait le mot « tout » ?",
+  "r": "A juge un mouvement général. B demande de trier : un seul mauvais progrès suffit à répondre non, le vrai travail est donc de trouver le critère du tri."
+ },
+ {
+  "a": "Peut-on parler d’un progrès moral ?",
+  "b": "Peut-on parler d’un « progrès » moral ?",
+  "q": "À quoi servent les guillemets ?",
+  "r": "Dans B, le mot est mis à distance. Avant de savoir si la morale avance, il faut se demander si l’image de la marche en avant lui convient."
+ },
+ {
+  "a": "La conscience nous trompe-t-elle ?",
+  "b": "La conscience nous trompe-t-elle toujours ?",
+  "q": "Que demande l’adverbe ?",
+  "r": "Répondre oui à B se détruit : si elle trompe toujours, comment le saurais-je ? « Toujours » conduit à chercher ce qui permet de reconnaître l’erreur."
+ },
+ {
+  "a": "Le devoir est-il une liberté ?",
+  "b": "La liberté est-elle un devoir ?",
+  "q": "Quel terme est interrogé ?",
+  "r": "A part du devoir et le mesure à la liberté : obéir peut-il me libérer ? B part de la liberté : ai-je l’obligation d’être libre, comme le pensent Kant ou Sartre ?"
+ },
+ {
+  "a": "L’homme est-il un animal politique ?",
+  "b": "L’homme, animal politique",
+  "q": "Que fait la virgule ?",
+  "r": "Dans B, elle vaut un signe égal : une définition est donnée. Il faut l’expliquer avant de se demander ce qu’elle laisse de côté."
+ }
+]

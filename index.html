@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr" data-platform="hub" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Philo &amp; Psycho · Apprendre à penser un sujet</title>
+  <meta name="description" content="Philosophie et psychologie en deux versants : histoire, exemples par programme (terminale, prépa ECG), auteurs classiques et méthode de la dissertation." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%231d4e6b'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-size='44' fill='white'%3E?%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./shared/css/base.css" />
+  <link rel="stylesheet" href="./shared/css/theme.css" />
+</head>
+<body>
+  <div class="hub">
+    <header class="hub-top"><strong>Philo &amp; Psycho</strong><button type="button" class="fp-btn fp-btn-sm" data-theme-toggle="full">Mode sombre</button></header>
+    <main>
+      <section class="hub-demo">
+        <h1 id="demo"><button type="button" data-t="place" data-n="0">La liberté</button><button type="button" data-t="ponctuation" data-n="1">,</button> <button type="button" data-t="verbe" data-n="2">un fardeau</button>&nbsp;<button type="button" data-t="ponctuation" data-n="3">?</button></h1>
+        <p class="hub-note" id="note" aria-live="polite"></p>
+        <p class="hub-intro">Deux versants, philosophie et psychologie, et une méthode pour écrire. Touche un mot ou un signe du sujet pour l’interroger.</p>
+      </section>
+      <section class="hub-doors" aria-label="Les deux versants">
+        <div class="hub-door hub-door--philo"><h2>Philosophie</h2><p>Des idées replacées dans leur histoire, puis mises au travail sur des exemples.</p><ul>
+          <li><a href="./philo/#/histoire">Histoire de la philosophie <span>10 moments</span></a></li>
+          <li><a href="./philo/#/terminale">Exemples, terminale <span>17 notions</span></a></li>
+          <li><a href="./philo/#/prepa">Exemples, prépa ECG 1re année <span>9 rubriques</span></a></li>
+          <li><a href="./philo/#/auteurs">Auteurs à s’approprier <span>26 auteurs</span></a></li></ul></div>
+        <div class="hub-door hub-door--psycho"><h2>Psychologie</h2><p>Ce que les expériences montrent, et ce qu’elles ne prouvent pas.</p><ul>
+          <li><a href="./psycho/#/histoire">Histoire de la psychologie <span>8 moments</span></a></li>
+          <li><a href="./psycho/#/themes">Exemples par thème <span>8 thèmes</span></a></li>
+          <li><a href="./psycho/#/experiences">Expériences à mobiliser <span>16 expériences</span></a></li>
+          <li><a href="./psycho/#/auteurs">Auteurs à s’approprier <span>18 auteurs</span></a></li></ul></div>
+      </section>
+      <section class="hub-method"><h2>Méthode de la dissertation</h2><p>Interroger les mots, leur place, la ponctuation. Choisir un plan selon le type de sujet. Construire un paragraphe, de l’idée à l’utilité de l’argument.</p>
+        <div class="fp-row fp-wrap" style="gap:10px"><a class="fp-btn fp-btn-primary" href="./methode/#/atelier/analyser">Décortiquer un sujet</a><a class="fp-btn" href="./methode/">Lire les leçons</a><a class="fp-btn" href="./methode/#/atelier/paragraphe">Construire un paragraphe</a></div></section>
+    </main>
+    <footer class="hub-foot">Gratuit et sans compte. Ta progression reste dans ton navigateur. Fiches rédigées pour ce site ; les ouvrages de référence sont cités et ne sont pas reproduits.</footer>
+  </div>
+  <script type="module">
+    import { initTheme } from "./shared/js/theme.js";
+    initTheme("hub");
+    const NOTES = [
+      ["Une notion en tête", "Elle est posée comme une seule réalité. Écris « des libertés » : la question devient plus facile, donc différente."],
+      ["La virgule", "Elle remplace le verbe. Deux mots que l’on n’attendait pas ensemble se touchent : ta première tâche est d’expliquer cette surprise."],
+      ["L’article « un »", "Un fardeau, donc quelque chose que l’on porte. Qui le porte ? Peut-on le poser ? Et si l’on préférait le garder ?"],
+      ["Le point d’interrogation", "Une réponse est attendue. Enlève-le : la phrase devient une plainte, et c’est à toi d’inventer la question."]
+    ];
+    const show = n => {
+      document.querySelectorAll("#demo button").forEach(b => b.setAttribute("aria-pressed", b.dataset.n === String(n)));
+      document.getElementById("note").innerHTML = `<strong>${NOTES[n][0]}</strong>${NOTES[n][1]}`;
+    };
+    document.querySelectorAll("#demo button").forEach(b => b.addEventListener("click", () => show(b.dataset.n)));
+    show(1);
+  </script>
+</body>
+</html>
