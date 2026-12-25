@@ -1,4 +1,4 @@
-# philo-psycho-prep : consignes pour Claude Code
+# philosogie : consignes pour Claude Code
 
 Site statique en modules ES natifs, sans framework ni compilation côté navigateur, sur le modèle de finance-prep. Contenu en français, tutoiement.
 
