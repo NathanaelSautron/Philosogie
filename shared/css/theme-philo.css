@@ -1,0 +1,67 @@
+/* Philosophie : bordeaux et vert antique, angles nets, titres à empattements. */
+html[data-platform="philo"] {
+  --font-display: "Lora", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --heading-tracking: -0.015em;
+  --card-radius: 6px;
+  --btn-radius: 5px;
+  --badge-radius: 4px;
+  --emblem-radius: 5px;
+}
+html[data-platform="philo"][data-theme="light"] {
+  --bg: #f7f5f6;
+  --card: #ffffff;
+  --sidebar: #efe9eb;
+  --border: #ddd3d6;
+  --fg: #21161a;
+  --muted: #665860;
+  --primary: #7a2036;
+  --primary-fg: #ffffff;
+  --accent-2: #2c6e68;
+  --link: #7a2036;
+  --success: #1c7046;
+  --warning: #97590a;
+  --error: #b8321f;
+  --emblem-bg: #7a2036;
+  --emblem-fg: #ffffff;
+  --emblem-border: none;
+  --card-shadow: 0 1px 4px rgba(60, 20, 32, 0.05);
+  --chart-1: #7a2036;
+  --chart-2: #2c6e68;
+  --chart-3: #8d5b12;
+  --chart-4: #4b4a8f;
+  --chart-5: #a34457;
+  --chart-6: #3c6a94;
+}
+html[data-platform="philo"][data-theme="dark"] {
+  --bg: #161013;
+  --card: #20171b;
+  --sidebar: #1a1316;
+  --border: #3b2c32;
+  --fg: #f4ecee;
+  --muted: #b7a4ab;
+  --primary: #ec93a6;
+  --primary-fg: #2a0c14;
+  --accent-2: #6cc2b8;
+  --link: #f0a5b5;
+  --success: #6fd19b;
+  --warning: #efb75e;
+  --error: #ff8f7c;
+  --emblem-bg: #7a2036;
+  --emblem-fg: #ffffff;
+  --emblem-border: none;
+  --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --chart-1: #ec93a6;
+  --chart-2: #6cc2b8;
+  --chart-3: #e5b566;
+  --chart-4: #a9a8ee;
+  --chart-5: #f3b0a0;
+  --chart-6: #8fbfe8;
+}
+html[data-platform="philo"] .fp-nav-btn { border-radius: 5px; border-left: 3px solid transparent; }
+html[data-platform="philo"] .fp-nav-btn.is-active { border-color: transparent; border-left-color: var(--primary); }
+html[data-platform="philo"] .fp-mobile-tab { border-radius: 5px; }
+html[data-platform="philo"] .fp-kicker { color: var(--accent-2); }
+html[data-platform="philo"] .fc-card { border-top: 3px solid var(--primary); }
+html[data-platform="philo"] .fp-tab.is-active { box-shadow: inset 0 -2px 0 var(--accent-2); }

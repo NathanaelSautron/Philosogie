@@ -1,0 +1,69 @@
+/* Psychologie : bleu pétrole et corail, formes rondes, titres sans empattement. */
+html[data-platform="psycho"] {
+  --font-display: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --heading-tracking: -0.02em;
+  --card-radius: 18px;
+  --btn-radius: 12px;
+  --badge-radius: 999px;
+  --emblem-radius: 50%;
+}
+html[data-platform="psycho"][data-theme="light"] {
+  --bg: #f0f6f7;
+  --card: #ffffff;
+  --sidebar: #ffffff;
+  --border: #d2e1e4;
+  --fg: #0f2226;
+  --muted: #4f666b;
+  --primary: #0b6170;
+  --primary-fg: #ffffff;
+  --accent-2: #c04a31;
+  --link: #0b6170;
+  --success: #1a7348;
+  --warning: #945a00;
+  --error: #b5273c;
+  --emblem-bg: #0b6170;
+  --emblem-fg: #ffffff;
+  --emblem-border: none;
+  --card-shadow: 0 2px 12px rgba(11, 97, 112, 0.06);
+  --chart-1: #0b6170;
+  --chart-2: #c04a31;
+  --chart-3: #6a4fa3;
+  --chart-4: #8a6a00;
+  --chart-5: #1a7348;
+  --chart-6: #2f6db5;
+}
+html[data-platform="psycho"][data-theme="dark"] {
+  --bg: #0a1518;
+  --card: #122125;
+  --sidebar: #0e1a1d;
+  --border: #25393e;
+  --fg: #e9f3f5;
+  --muted: #9bb3b8;
+  --primary: #62c9d9;
+  --primary-fg: #04242a;
+  --accent-2: #ff9a80;
+  --link: #7fd6e4;
+  --success: #6fd6a0;
+  --warning: #f0bc62;
+  --error: #ff8b99;
+  --emblem-bg: #0b6170;
+  --emblem-fg: #ffffff;
+  --emblem-border: none;
+  --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --chart-1: #62c9d9;
+  --chart-2: #ff9a80;
+  --chart-3: #bda6f0;
+  --chart-4: #e6c65c;
+  --chart-5: #6fd6a0;
+  --chart-6: #8dbbf5;
+}
+html[data-platform="psycho"] .fp-nav-btn { border-radius: 999px; padding-inline: 14px; }
+html[data-platform="psycho"] .fp-nav-btn.is-active { background: var(--primary); color: var(--primary-fg); border-color: transparent; }
+html[data-platform="psycho"] .fp-nav-btn.is-active .fp-badge { background: color-mix(in srgb, var(--primary-fg) 20%, transparent); color: inherit; }
+html[data-platform="psycho"] .fp-tab, html[data-platform="psycho"] .pp-go { border-radius: 999px; }
+html[data-platform="psycho"] .pp-box, html[data-platform="psycho"] .pp-example dl > div { border-left: 0; border-radius: 12px; }
+html[data-platform="psycho"] .pp-card { border-top-width: 1px; border-color: var(--border); }
+html[data-platform="psycho"] .pp-card:hover { border-color: var(--primary); }
+html[data-platform="psycho"] .fp-kicker { color: var(--accent-2); }

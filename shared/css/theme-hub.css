@@ -1,0 +1,66 @@
+/* Accueil : neutre, pour laisser la couleur aux deux versants. */
+html[data-platform="hub"] {
+  --font-display: "Lora", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --heading-tracking: -0.02em;
+  --card-radius: 14px;
+  --btn-radius: 10px;
+  --philo: #7a2036;
+  --psycho: #0b6170;
+}
+html[data-platform="hub"][data-theme="light"] {
+  --bg: #f7f7f8;
+  --card: #ffffff;
+  --sidebar: #ffffff;
+  --border: #e0e0e4;
+  --fg: #17171b;
+  --muted: #5d5e68;
+  --primary: #17171b;
+  --primary-fg: #ffffff;
+  --accent-2: #5d5e68;
+  --link: #17171b;
+  --success: #1c7046;
+  --warning: #97590a;
+  --error: #b8321f;
+  --card-shadow: 0 2px 10px rgba(20, 20, 26, 0.05);
+}
+html[data-platform="hub"][data-theme="dark"] {
+  --bg: #0e0e11;
+  --card: #18181d;
+  --sidebar: #131317;
+  --border: #2c2c35;
+  --fg: #f1f1f4;
+  --muted: #a3a4b0;
+  --primary: #f1f1f4;
+  --primary-fg: #0e0e11;
+  --accent-2: #a3a4b0;
+  --link: #f1f1f4;
+  --success: #6fd19b;
+  --warning: #efb75e;
+  --error: #ff8f7c;
+  --card-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+}
+.hub-page { min-height: 100vh; display: flex; flex-direction: column; }
+.hub-wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+.hub-header { border-bottom: 1px solid var(--border); background: var(--card); }
+.hub-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
+.hub-logo { display: flex; align-items: center; gap: 10px; color: var(--fg); font-weight: 700; font-size: 15.5px; }
+.hub-logo:hover { text-decoration: none; }
+.hub-logo-mark { width: 34px; height: 34px; border-radius: 9px; background: var(--fg); color: var(--bg); display: grid; place-items: center; font: 700 13px/1 var(--font-mono); }
+.hub-main { flex: 1; display: grid; align-content: center; gap: 24px; padding-block: 32px 40px; }
+.hub-main h1 { font-size: clamp(24px, 3.4vw, 36px); line-height: 1.2; }
+.hub-doors { display: grid; gap: 18px; }
+@media (min-width: 720px) { .hub-doors { grid-template-columns: 1fr 1fr; } }
+.hub-door { display: flex; flex-direction: column; gap: 16px; padding: clamp(22px, 3vw, 34px); color: var(--fg); background: var(--card); border: 1px solid var(--border); border-top: 5px solid var(--c); box-shadow: var(--card-shadow); transition: transform 160ms ease, border-color 160ms ease; }
+.hub-door:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--c); }
+.hub-door:focus-visible { outline: 3px solid var(--c); outline-offset: 3px; }
+.hub-door--philo { --c: var(--philo); border-radius: 6px; }
+.hub-door--psycho { --c: var(--psycho); border-radius: 22px; }
+.hub-emblem { width: 58px; height: 58px; display: grid; place-items: center; background: var(--c); color: #fff; font: 500 34px/1 Georgia, serif; }
+.hub-door--philo .hub-emblem { border-radius: 6px; } .hub-door--psycho .hub-emblem { border-radius: 50%; }
+.hub-door h2 { font-size: clamp(25px, 3vw, 33px); }
+.hub-door--psycho h2 { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
+.hub-door ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; font-size: 14.5px; color: var(--muted); }
+.hub-cta { margin-top: auto; padding: 12px 18px; text-align: center; font-weight: 600; font-size: 14.5px; background: var(--c); color: #fff; }
+.hub-door--philo .hub-cta { border-radius: 5px; } .hub-door--psycho .hub-cta { border-radius: 999px; }
