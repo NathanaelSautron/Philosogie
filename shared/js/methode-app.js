@@ -1,7 +1,5 @@
-/* Section Méthode : leçons + cinq ateliers. */
-import { initTheme } from "./theme.js";
+/* Méthode de la dissertation : leçons et cinq ateliers, montés dans le versant philosophie. */
 import { createStore } from "./storage.js";
-import { mountAppShell } from "./app-shell.js";
 import { $, $$, esc, norm, shuffle, showToast } from "./utils.js";
 import { rich, inline, plain } from "./rich.js";
 import { analyser } from "./analyse.js";
@@ -23,52 +21,50 @@ const TEMPS = [
 ];
 const ATELIERS = [
   ["analyser", "Décortiquer un sujet", "Écris un énoncé : mots, place et ponctuation sont interrogés un à un."],
-  ["comparer", "Deux énoncés presque pareils", "Une virgule ou un adverbe change. Que faut-il faire de différent ?"],
-  ["plan", "Quel plan pour ce sujet ?", "Reconnais la forme et choisis le plan qui lui convient."],
+  ["comparer", "Comparer deux sujets", "Une virgule ou un adverbe change. Que faut-il faire de différent ?"],
+  ["plan", "Choisir un plan", "Reconnais la forme et choisis le plan qui lui convient."],
   ["paragraphe", "Construire un paragraphe", "Les six temps, de l’idée à l’utilité de l’argument."],
   ["ordre", "Remettre dans l’ordre", "Un paragraphe en désordre. Retrouve son mouvement."]
 ];
 
-export async function startMethode() {
-  initTheme("methode");
-  const root = $("#app");
-  let lecons, plans, comparer, ordre;
-  try {
-    [lecons, plans, comparer, ordre] = await Promise.all(["lecons", "plans", "comparer", "ordre"].map(async n => {
-      const r = await fetch(`./data/${n}.json`);
-      if (!r.ok) throw new Error(`${n}.json (HTTP ${r.status})`);
-      return r.json();
-    }));
-  } catch (e) {
-    root.innerHTML = `<div class="pp-fail"><h1>Le contenu n’a pas pu être chargé</h1><p>${esc(e.message)}. En local, lance <code>npm run serve</code>.</p></div>`;
-    return;
-  }
+export async function createMethode({ onProgress }) {
+  const [lecons, plans, comparer, ordre] = await Promise.all(["methode", "plans", "comparer", "ordre"].map(async n => {
+    const r = await fetch(`./data/${n}.json`);
+    if (!r.ok) throw new Error(`${n}.json (HTTP ${r.status})`);
+    return r.json();
+  }));
   const store = createStore("pp_methode_v1", () => ({ done: {}, notes: {}, para: {}, planOk: {} }));
   const st = () => store.get();
-  let shell, route = { vue: "lecons", id: null, q: new URLSearchParams() };
-  const chrome = () => { const n = lecons.filter(l => st().done[l.id]).length; shell?.updateProgress(Math.round(100 * n / lecons.length), `${n} / ${lecons.length}`, "leçons travaillées"); };
+  const faites = () => lecons.filter(l => st().done[l.id]).length;
 
   function lessonList(el) {
-    el.innerHTML = `<header class="pp-hero"><h1>Une dissertation se joue dans les mots du sujet.</h1><p>Onze leçons courtes, de la lecture de l’énoncé à la relecture, et cinq ateliers pour t’exercer. La méthode vaut pour le bac comme pour la prépa ECG.</p><a class="fp-btn fp-btn-primary" href="#/atelier/analyser">Décortiquer un sujet</a></header>
-      <ol class="pp-list pp-list--time">${lecons.map(l => `<li><a href="#/lecons/${l.id}"><span class="pp-sous">${esc(l.sous)}</span><strong>${esc(l.titre)}</strong><span class="pp-desc">${inline(l.essentiel)}</span></a>${st().done[l.id] ? '<span class="pp-ok">Faite</span>' : ""}</li>`).join("")}</ol>`;
-  }
-  function lesson(el, l) {
-    const i = lecons.indexOf(l);
-    el.innerHTML = `<article class="pp-entry"><header class="pp-head"><a class="pp-back" href="#/lecons">← Les leçons</a><p class="pp-sous">${esc(l.sous)}</p><h1>${esc(l.titre)}</h1><p class="pp-question">${inline(l.essentiel)}</p></header>
-      <div class="pp-lesson">${rich(l.lecon)}</div>
-      <section class="pp-block pp-block--own"><h2>À toi</h2><div class="pp-body">${rich(l.exercice)}<label>Ma réponse<textarea rows="5" id="lr">${esc(st().notes[l.id] || "")}</textarea></label><button type="button" class="fp-btn fp-btn-primary" id="ld">${st().done[l.id] ? "Leçon faite. Annuler" : "Leçon faite"}</button></div></section>
-      <nav class="pp-pn" aria-label="Leçons voisines">${i ? `<a href="#/lecons/${lecons[i - 1].id}">← ${esc(lecons[i - 1].titre)}</a>` : "<span></span>"}${lecons[i + 1] ? `<a href="#/lecons/${lecons[i + 1].id}">${esc(lecons[i + 1].titre)} →</a>` : ""}</nav></article>`;
-    $("#lr", el).addEventListener("input", e => { st().notes[l.id] = e.target.value; store.save(); });
-    $("#ld", el).addEventListener("click", e => { if (st().done[l.id]) delete st().done[l.id]; else st().done[l.id] = true; store.save(); chrome(); e.target.textContent = st().done[l.id] ? "Leçon faite. Annuler" : "Leçon faite"; });
+    el.innerHTML = `<div class="fp-page-head"><div><h1 class="fp-h1">Méthode de la dissertation</h1><p class="fp-sub">${lecons.length} leçons, dans l’ordre du travail · ${faites()} faite${faites() > 1 ? "s" : ""}</p></div><a class="fp-btn fp-btn-primary fp-btn-sm" href="#/ateliers/analyser">Décortiquer un sujet</a></div>
+      <section class="fp-grid fp-grid-3">${lecons.map(l => `<a class="fp-card fp-card-sm pp-card" href="#/methode/${l.id}"><span class="fp-row-between"><span class="fp-badge fp-badge-primary">${esc(l.sous)}</span>${st().done[l.id] ? '<span class="fp-badge fp-badge-success">Faite</span>' : ""}</span><strong class="fp-h3">${esc(l.titre)}</strong><span class="pp-card-foot"><span>Leçon et exercice</span><span class="pp-go">Étudier →</span></span></a>`).join("")}</section>`;
   }
 
-  const head = id => { const a = ATELIERS.find(x => x[0] === id); return `<header class="pp-head"><a class="pp-back" href="#/atelier">← Les ateliers</a><h1>${a[1]}</h1><p>${a[2]}</p></header>`; };
+  function lesson(el, l) {
+    const i = lecons.indexOf(l);
+    const parts = l.lecon.split(/^### /m).map(x => x.trim()).filter(Boolean);
+    const cards = parts.map((x, k) => (k === 0 && !l.lecon.trimStart().startsWith("### ")) ? ["L’essentiel", x] : [x.split("\n")[0], x.split("\n").slice(1).join("\n")]);
+    el.innerHTML = `<div class="fp-page-head"><div><span class="fp-badge fp-badge-accent">${esc(l.sous)}</span><h1 class="fp-h1" style="margin-top:6px">${esc(l.titre)}</h1></div>
+        <div class="fp-row fp-wrap" style="gap:8px"><select class="fp-select" aria-label="Choisir une leçon">${lecons.map(x => `<option value="${x.id}" ${x === l ? "selected" : ""}>${esc(x.sous)} · ${esc(x.titre)}</option>`).join("")}</select><button type="button" class="fp-btn fp-btn-sm ${st().done[l.id] ? "" : "fp-btn-primary"}" id="ld"></button></div></div>
+      <div class="fp-card fp-card-tinted pp-text pp-key">${rich(l.essentiel)}</div>
+      ${cards.map(([t, x], k) => `<details class="fp-card fp-card-sm pp-fold" open><summary><span class="pp-num">${String(k + 1).padStart(2, "0")}</span>${inline(t)}</summary><div class="pp-text pp-lesson">${rich(x)}</div></details>`).join("")}
+      <section class="fp-card pp-own"><h2 class="fp-h3">À toi</h2><div class="pp-text">${rich(l.exercice)}</div><label>Ma réponse<textarea rows="5" id="lr">${esc(st().notes[l.id] || "")}</textarea></label></section>
+      <nav class="fp-row-between pp-pn" aria-label="Leçons voisines">${i ? `<a class="fp-btn fp-btn-sm" href="#/methode/${lecons[i - 1].id}">← ${esc(lecons[i - 1].titre)}</a>` : "<span></span>"}${lecons[i + 1] ? `<a class="fp-btn fp-btn-sm" href="#/methode/${lecons[i + 1].id}">${esc(lecons[i + 1].titre)} →</a>` : ""}</nav>`;
+    $("select", el).addEventListener("change", e => { location.hash = `#/methode/${e.target.value}`; });
+    $("#lr", el).addEventListener("input", e => { st().notes[l.id] = e.target.value; store.save(); });
+    const b = $("#ld", el), paint = () => { const on = !!st().done[l.id]; b.textContent = on ? "✓ Leçon faite" : "Marquer comme faite"; b.classList.toggle("fp-btn-primary", !on); b.setAttribute("aria-pressed", on); };
+    b.addEventListener("click", () => { if (st().done[l.id]) delete st().done[l.id]; else st().done[l.id] = true; store.save(); onProgress(); paint(); });
+    paint();
+  }
+
   const planHtml = k => `<h3>${PLANS[k][0]}</h3><ol>${PLANS[k][1].map(x => `<li>${x}</li>`).join("")}</ol>`;
 
   const views = {
     analyser(el, q) {
       const exemples = ["La liberté, un fardeau ?", "Peut-on tout dire ?", "Le progrès", "Le travail n’est-il qu’une contrainte ?", "Mythe et vérité", "Pourquoi obéit-on aux lois ?", "Peut-on parler d’un « progrès » moral ?"];
-      el.innerHTML = `${head("analyser")}<form class="pp-ask"><label for="sj">Ton sujet, avec sa ponctuation exacte</label><div><input id="sj" class="fp-input" maxlength="300" autocomplete="off" value="${esc(q.get("s") || exemples[0])}"><button class="fp-btn fp-btn-primary">Décortiquer</button></div></form>
+      el.innerHTML = `<form class="fp-card pp-ask"><label for="sj">Ton sujet, avec sa ponctuation exacte</label><div><input id="sj" class="fp-input" maxlength="300" autocomplete="off" value="${esc(q.get("s") || exemples[0])}"><button class="fp-btn fp-btn-primary">Décortiquer</button></div></form>
         <ul class="pp-chips pp-chips--btn">${exemples.map(x => `<li><button type="button">${esc(x)}</button></li>`).join("")}</ul><div id="out" aria-live="polite"></div>`;
       const run = () => {
         const r = analyser($("#sj", el).value), out = $("#out", el);
@@ -77,10 +73,10 @@ export async function startMethode() {
         const placed = r.marques.filter(m => m.debut >= 0);
         placed.forEach((m, i) => { html += esc(r.texte.slice(pos, m.debut)) + `<mark data-t="${m.type}">${esc(r.texte.slice(m.debut, m.fin))}<sup>${i + 1}</sup></mark>`; pos = m.fin; });
         html += esc(r.texte.slice(pos));
-        out.innerHTML = `<p class="pp-subject">${html}</p>
-          <ol class="pp-marks">${r.marques.map(m => `<li data-t="${m.type}"><strong>${esc(m.titre)}</strong> ${esc(m.note)}</li>`).join("")}</ol>
-          <section class="pp-block"><h2>${esc(r.forme)}</h2><div class="pp-body"><p>${esc(r.conseil)}</p>${planHtml(r.plan)}</div></section>
-          <section class="pp-block pp-block--own"><h2>Ton problème</h2><div class="pp-body"><label>D’un côté, il semble évident que…<textarea rows="2" data-p="a"></textarea></label><label>Mais de l’autre, il faut bien reconnaître que…<textarea rows="2" data-p="b"></textarea></label><label>Dès lors, comment comprendre que…<textarea rows="2" data-p="c"></textarea></label></div></section>
+        out.innerHTML = `<div class="fp-card"><p class="pp-subject">${html}</p>
+          <ol class="pp-marks">${r.marques.map(m => `<li data-t="${m.type}"><strong>${esc(m.titre)}</strong> ${esc(m.note)}</li>`).join("")}</ol></div>
+          <section class="fp-card pp-out"><h2>${esc(r.forme)}</h2><div class="pp-body"><p>${esc(r.conseil)}</p>${planHtml(r.plan)}</div></section>
+          <section class="fp-card pp-own"><h2>Ton problème</h2><div class="pp-body"><label>D’un côté, il semble évident que…<textarea rows="2" data-p="a"></textarea></label><label>Mais de l’autre, il faut bien reconnaître que…<textarea rows="2" data-p="b"></textarea></label><label>Dès lors, comment comprendre que…<textarea rows="2" data-p="c"></textarea></label></div></section>
           <p class="pp-sous">Ces remarques viennent de règles simples. Elles peuvent manquer un mot important : c’est toi qui lis.</p>`;
         const key = "pb:" + r.texte;
         $$("[data-p]", out).forEach(t => { t.value = (st().notes[key] || {})[t.dataset.p] || ""; t.addEventListener("input", () => { (st().notes[key] ||= {})[t.dataset.p] = t.value; store.save(); }); });
@@ -90,12 +86,12 @@ export async function startMethode() {
       run();
     },
     comparer(el) {
-      el.innerHTML = head("comparer") + comparer.map((c, i) => `<section class="pp-pair"><p class="pp-subject"><span>A</span>${esc(c.a)}</p><p class="pp-subject"><span>B</span>${esc(c.b)}</p><details><summary>${esc(c.q)}</summary><p>${esc(c.r)}</p></details></section>`).join("");
+      el.innerHTML = comparer.map((c, i) => `<section class="fp-card pp-pair"><p class="pp-subject"><span>A</span>${esc(c.a)}</p><p class="pp-subject"><span>B</span>${esc(c.b)}</p><details><summary>${esc(c.q)}</summary><p>${esc(c.r)}</p></details></section>`).join("");
     },
     plan(el) {
       let i = 0, ok = 0;
       const order = shuffle(plans);
-      el.innerHTML = head("plan") + `<div id="pl" aria-live="polite"></div>`;
+      el.innerHTML = `<div id="pl" class="fp-card" aria-live="polite"></div>`;
       const box = $("#pl", el);
       const show = () => {
         if (i >= order.length) { box.innerHTML = `<p class="pp-lead">${ok} sur ${order.length} du premier coup.</p><button type="button" class="fp-btn fp-btn-primary">Recommencer</button>`; $("button", box).addEventListener("click", () => views.plan(el)); return; }
@@ -113,7 +109,7 @@ export async function startMethode() {
     },
     paragraphe(el) {
       const v = st().para;
-      el.innerHTML = `${head("paragraphe")}<div class="pp-build"><form><label>Sujet<input class="fp-input" data-f="sujet" value="${esc(v.sujet || "")}" placeholder="Suis-je le mieux placé pour me connaître ?"></label>
+      el.innerHTML = `<div class="pp-build"><form><label>Sujet<input class="fp-input" data-f="sujet" value="${esc(v.sujet || "")}" placeholder="Suis-je le mieux placé pour me connaître ?"></label>
         ${TEMPS.map(([k, t, aide, ph], i) => `<label><b>${i + 1}. ${t}</b><small>${aide}</small><textarea rows="3" data-f="${k}" placeholder="${esc(ph)}">${esc(v[k] || "")}</textarea></label>`).join("")}</form>
         <aside><h2>Ton paragraphe</h2><p class="pp-sheet" aria-live="polite"></p><ul class="pp-checks"></ul><div class="fp-row fp-wrap" style="gap:8px"><button type="button" class="fp-btn fp-btn-primary" id="pc">Copier</button><button type="button" class="fp-btn" id="pv">Vider</button></div></aside></div>`;
       const text = () => TEMPS.map(([k]) => (v[k] || "").trim()).filter(Boolean).join(" ");
@@ -140,7 +136,7 @@ export async function startMethode() {
       upd();
     },
     ordre(el) {
-      el.innerHTML = head("ordre") + ordre.map((o, n) => `<section class="pp-order" data-n="${n}"><h2>${esc(o.sujet)}</h2><p>Choisis les phrases dans l’ordre : idée, explication, référence, exemple, analyse, utilité.</p><ol></ol><div class="pp-pool"></div><p class="pp-msg" role="status"></p></section>`).join("");
+      el.innerHTML = ordre.map((o, n) => `<section class="fp-card pp-order" data-n="${n}"><h2>${esc(o.sujet)}</h2><p>Choisis les phrases dans l’ordre : idée, explication, référence, exemple, analyse, utilité.</p><ol></ol><div class="pp-pool"></div><p class="pp-msg" role="status"></p></section>`).join("");
       $$(".pp-order", el).forEach(sec => {
         const o = ordre[sec.dataset.n]; let k = 0;
         const pool = $(".pp-pool", sec), msg = $(".pp-msg", sec);
@@ -154,36 +150,21 @@ export async function startMethode() {
       });
     }
   };
-  function atelierList(el) {
-    el.innerHTML = `<header class="pp-head"><h1>Les ateliers</h1><p>Ce que tu écris est enregistré dans ce navigateur.</p></header><ul class="pp-list">${ATELIERS.map(a => `<li><a href="#/atelier/${a[0]}"><strong>${a[1]}</strong><span class="pp-desc">${a[2]}</span></a></li>`).join("")}</ul>`;
-  }
 
-  const nav = [{ id: "lecons", label: "Les leçons", shortLabel: "Leçons" }, { id: "atelier", label: "Les ateliers", shortLabel: "Ateliers" }, { id: "p", label: "Philosophie", href: "../philo/" }, { id: "y", label: "Psychologie", href: "../psycho/" }];
-  shell = mountAppShell({
-    rootEl: root, brand: { title: "Méthode", subtitle: "La dissertation, pas à pas", shortCode: "Mé", progressLabel: "Leçons" },
-    navItems: nav, views: ["lecons", "atelier"], shareConfig: { title: "Méthode de la dissertation", text: "Lire un sujet, choisir un plan, construire un paragraphe.", url: location.href },
-    searchSuggestions: ["ponctuation", "plan dialectique", "paragraphe", "transition", "accroche"], disclaimerHtml: "Les exemples de copies ont été rédigés pour ce site.",
-    onViewChange: vue => {
-      const el = $(`#view-${vue}`);
-      if (route.vue !== vue) route = { vue, id: null, q: new URLSearchParams() };
-      const t = `#/${vue}${route.id ? "/" + route.id : ""}`;
-      if (location.hash.split("?")[0] !== t) history.pushState(null, "", t);
-      const l = lecons.find(x => x.id === route.id);
-      document.title = `${vue === "lecons" ? (l ? l.titre : "Leçons") : (ATELIERS.find(a => a[0] === route.id) || [0, "Ateliers"])[1]} · Méthode`;
-      if (vue === "lecons") l ? lesson(el, l) : lessonList(el);
-      else views[route.id] ? views[route.id](el, route.q) : atelierList(el);
+  return {
+    lecons, ateliers: ATELIERS, faites, store,
+    renderLecons(el, id) { const l = lecons.find(x => x.id === id); if (l) lesson(el, l); else lessonList(el); return l ? l.titre : null; },
+    renderAteliers(el, id, q) {
+      const a = ATELIERS.find(x => x[0] === id) || ATELIERS[0];
+      el.innerHTML = `<div class="fp-page-head"><div><h1 class="fp-h1">Ateliers</h1><p class="fp-sub">${a[2]}</p></div></div>
+        <div class="fp-tabs" role="navigation" aria-label="Ateliers">${ATELIERS.map(x => `<a class="fp-tab ${x === a ? "is-active" : ""}" ${x === a ? 'aria-current="page"' : ""} href="#/ateliers/${x[0]}">${x[1]}</a>`).join("")}</div>
+        <div class="fp-stack pp-atelier"></div>`;
+      views[a[0]]($(".pp-atelier", el), q);
+      return a[1];
     },
-    onSearchSelect: h => { location.hash = h.url; }
-  });
-  shell.setSearchIndex([...lecons.map(l => ({ url: `#/lecons/${l.id}`, text: l.titre, normText: norm(plain(JSON.stringify(l))), modName: l.sous, mapTitle: "", path: ["Leçons"] })), ...ATELIERS.map(a => ({ url: `#/atelier/${a[0]}`, text: a[1], normText: norm(a[1] + a[2]), modName: "Atelier", mapTitle: "", path: ["Ateliers"] }))]);
-  chrome();
-  const fromHash = () => {
-    const [p, q] = location.hash.split("?");
-    const [, vue, id] = p.split("/");
-    route = { vue: vue === "atelier" ? "atelier" : "lecons", id: id || null, q: new URLSearchParams(q || "") };
-    shell.setView(route.vue);
+    index: [
+      ...lecons.map(l => ({ vue: "methode", id: l.id, text: l.titre, normText: norm(plain(JSON.stringify(l))), modName: "Méthode", mapTitle: l.sous, path: [l.sous] })),
+      ...ATELIERS.map(a => ({ vue: "ateliers", id: a[0], text: a[1], normText: norm(a[1] + " " + a[2]), modName: "Atelier", mapTitle: "", path: ["Dissertation"] }))
+    ]
   };
-  window.addEventListener("hashchange", fromHash);
-  window.addEventListener("popstate", fromHash);
-  fromHash();
 }

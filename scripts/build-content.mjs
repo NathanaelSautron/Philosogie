@@ -20,7 +20,7 @@ const FILES = [
   { src: "psycho/themes", section: "psycho", vue: "themes", required: [...EX, "philo"] },
   { src: "psycho/experiences", section: "psycho", vue: "experiences", required: ["protocole", "resultat", "montre", "limite", "notions", "phrase"] },
   { src: "psycho/auteurs", section: "psycho", vue: "auteurs", required: AUT },
-  { src: "methode/lecons", section: "methode", vue: "lecons", required: ["essentiel", "lecon", "exercice"] }
+  { src: "methode/lecons", section: "philo", vue: "methode", required: ["essentiel", "lecon", "exercice"] }
 ];
 
 const slugify = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/œ/g, "oe").trim().replace(/[^a-z0-9]+/g, "-");
@@ -110,7 +110,7 @@ if (errors.length) { console.error(`Contenu : ${errors.length} erreur(s)\n  ` + 
 
 const typoDeep = v => typeof v === "string" ? typo(v) : Array.isArray(v) ? v.map(typoDeep) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, typoDeep(x)])) : v;
 const outputs = FILES.map(d => [`${d.section}/data/${d.vue}.json`, data[d.src]]);
-for (const n of ["plans", "comparer", "ordre"]) outputs.push([`methode/data/${n}.json`, typoDeep(JSON.parse(readFileSync(path.join(ROOT, `content/methode/${n}.json`), "utf8")))]);
+for (const n of ["plans", "comparer", "ordre"]) outputs.push([`philo/data/${n}.json`, typoDeep(JSON.parse(readFileSync(path.join(ROOT, `content/methode/${n}.json`), "utf8")))]);
 const stats = Object.fromEntries(FILES.map(d => [d.src, data[d.src].length]));
 const count = (sec, k) => FILES.filter(f => f.section === sec).flatMap(f => data[f.src]).reduce((n, e) => n + (e[k] || []).length, 0);
 ["philo", "psycho"].forEach(s => { stats[`${s}/cartes`] = count(s, "cartes"); stats[`${s}/qcm`] = count(s, "qcm"); });

@@ -19,18 +19,15 @@ export function mountAppShell({
   onSearchSelect,
   onGlobalKeydown
 }) {
-  const navHtmlDesktop = navItems.map(item => item.href ? `
-    <a class="fp-nav-btn fp-nav-link" href="${esc(item.href)}"><span class="fp-nav-btn-left"><span>${esc(item.label)}</span></span><span aria-hidden="true">→</span></a>
-  ` : `
+  const navHtmlDesktop = navItems.map((item, i) => `
+    ${item.group && item.group !== navItems[i - 1]?.group ? `<div class="fp-nav-group">${esc(item.group)}</div>` : ""}
     <button type="button" class="fp-nav-btn" data-view="${esc(item.id)}">
-      <span class="fp-nav-btn-left">${item.icon || ""}<span>${esc(item.label)}</span></span>
-      ${item.badgeId ? `<span id="${esc(item.badgeId)}" class="fp-badge fp-badge-muted tabular-nums">${esc(item.badgeInit || "")}</span>` : ""}
+      <span class="fp-nav-btn-left"><span>${esc(item.label)}</span></span>
+      ${item.badge ? `<span class="fp-badge fp-badge-muted tabular-nums">${esc(item.badge)}</span>` : ""}
     </button>
   `).join("");
 
-  const navHtmlMobile = navItems.map(item => item.href ? `
-    <a class="fp-mobile-tab" href="${esc(item.href)}">${esc(item.shortLabel || item.label)}</a>
-  ` : `
+  const navHtmlMobile = navItems.map(item => `
     <button type="button" class="fp-mobile-tab" data-view="${esc(item.id)}">${esc(item.shortLabel || item.label)}</button>
   `).join("");
 
@@ -39,7 +36,7 @@ export function mountAppShell({
       <aside class="fp-sidebar" aria-label="Navigation principale">
         <div>
           <div class="fp-brand-head">
-            <a href="../" class="fp-hub-back">← Accueil</a>
+            <a href="../" class="fp-hub-back">← Les deux versants</a>
             <div class="fp-brand-row">
               <div class="fp-emblem" aria-hidden="true">${brand.emblemHtml || esc(brand.shortCode)}</div>
               <div>
@@ -100,7 +97,7 @@ export function mountAppShell({
 
         <footer class="fp-footer">
           <div class="fp-footer-row">
-            <span><strong>Philo &amp; Psycho</strong> · <a href="../">Accueil</a> · <a href="../methode/">Méthode</a></span>
+            <span><strong>Philosogie</strong> · <a href="../">Accueil</a></span>
             <span>Ta progression reste dans ce navigateur · Aucun compte</span>
           </div>
           <div>${disclaimerHtml}</div>
@@ -138,6 +135,8 @@ export function mountAppShell({
     });
     $$(".fp-nav-btn").forEach(b => b.classList.toggle("is-active", b.dataset.view === viewId));
     $$(".fp-mobile-tab").forEach(b => b.classList.toggle("is-active", b.dataset.view === viewId));
+    const tab = $(".fp-mobile-tab.is-active");
+    if (tab) tab.parentElement.scrollLeft = tab.offsetLeft - 60;
     if (onViewChange) onViewChange(viewId, opts);
     window.scrollTo({ top: 0, behavior: "instant" });
   }

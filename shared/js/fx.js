@@ -117,7 +117,7 @@ export function initFx() {
 
   let saved = null;
   try { saved = localStorage.getItem(FX_KEY); } catch (_) {}
-  fxEnabled = saved === "1"; // site de lecture : effets désactivés par défaut
+  fxEnabled = saved === null ? !prefersReducedMotion() : saved === "1";
 
   // Create custom cursor elements for fine pointers (desktop)
   if (isFinePointer()) {

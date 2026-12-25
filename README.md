@@ -1,14 +1,13 @@
-# Philo & Psycho
+# Philosogie
 
-Site pour apprendre la philosophie et la psychologie, et s'entraîner à la dissertation.
+Site pour réviser la philosophie et la psychologie, construit sur le modèle de finance-prep. L'accueil ouvre sur deux versants ; chacun a sa barre latérale et son identité visuelle.
 
-| Partie | Contenu |
+| Versant | Onglets |
 |---|---|
-| **Philosophie** | 10 moments d'histoire, les 17 notions de terminale, les 9 rubriques d'ECG 1re année, 26 auteurs |
-| **Psychologie** | 8 moments d'histoire, 8 thèmes, 16 expériences avec leurs limites, 18 auteurs |
-| **Méthode** | 11 leçons et 5 ateliers : décortiquer un sujet, comparer des énoncés, choisir un plan, construire un paragraphe, remettre un paragraphe en ordre |
+| **Philosophie** | Histoire (10), Exemples Terminale (17), Exemples Prépa ECG 1re année (9), Auteurs (26), Méthode de la dissertation (11 leçons), Ateliers (5) |
+| **Psychologie** | Histoire (8), Exemples par thème (8), Expériences (16), Auteurs (18) |
 
-Chaque versant a aussi des flashcards, des QCM corrigés et un carnet personnel. La progression reste dans le navigateur, sans compte.
+Les deux ont aussi des flashcards, des QCM corrigés, des cartes mentales et un carnet. La progression reste dans le navigateur, sans compte.
 
 ## Lancer le site
 

@@ -3,7 +3,10 @@
 Site statique en modules ES natifs, sans framework ni compilation côté navigateur, sur le modèle de finance-prep. Contenu en français, tutoiement.
 
 - `content/**/*.md` est la seule source des fiches. `*/data/*.json` et `shared/stats.json` sont générés par `npm run content` : ne pas les modifier à la main, mais les commiter.
-- `shared/js/section-app.js` porte les deux versants, `methode-app.js` la méthode, `analyse.js` l'analyseur de sujets (testé dans `scripts/analyse.test.mjs`).
+- `shared/js/section-app.js` porte les deux versants (`config.js` liste leurs onglets). `methode-app.js` ajoute la méthode et les ateliers au versant philosophie. `mindmap-engine.js`, `quiz-engine.js` et `flashcard-engine.js` viennent de finance-prep ; les cartes mentales sont générées depuis les fiches (`carte()`).
+- `analyse.js` : analyseur de sujets, testé dans `scripts/analyse.test.mjs`.
+- Styles : `base.css` (finance-prep), `course.css` (composants), un `theme-*.css` par versant. Les deux versants doivent rester visuellement distincts. Interface dense et sobre, comme finance-prep : pas de grands titres ni de textes d'accroche.
+- Adresses : `#/vue/fiche/onglet`. `methode/index.html` redirige les anciens liens : le garder.
 - Progression dans `localStorage` : `pp_philo_v1`, `pp_psycho_v1`, `pp_methode_v1`. Ne jamais renommer ces clés, ni l'identifiant d'une fiche publiée : l'utilisateur perdrait sa progression.
 - `npm run check` avant chaque envoi ; `npm run e2e` après un changement d'interface (Playwright requis).
 
